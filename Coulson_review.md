@@ -1,175 +1,132 @@
-# Coulson 等 3,072 通道多路复用薄膜 μECoG 阵列：审稿意见
+# Coulson et al. 3,072 通道多路复用薄膜 μECoG 阵列：审稿意见
 
-1. 文中第 1 页第 13–22 行，作者报告了 3,072 电极低噪声记录及三个月慢性稳定性，但这两项结果分别来自 3,072 电极急性大鼠实验和 1,024 电极慢性小鼠实验（另见第 11 页第 367–375 行、第 13 页第 412–418 行）。将二者并列容易使读者误以为最大规格已完成慢性验证，请在摘要中分别标明器件规格、动物数和验证时长。
+1. 文中第 1 页第 13–22 行，作者将 3,072 电极记录与三个月慢性稳定性并列报告，但前者来自大鼠急性实验，后者来自小鼠植入 1,024 电极阵列的慢性实验，容易使读者误以为 3,072 电极阵列也已完成慢性验证。请在摘要中分别注明器件规格、动物种类和验证时长，并在第 25 页表 1（第 879–880 行）明确标出完成慢性验证的阵列规模。
 
-2. 文中第 2 页第 39–56 行，作者报告了逐电极独立布线在大规模阵列中的连接与制造困难，但未量化本文的 128 条互连相对于现有方案在连接器面积、装配时间、断线率和良率上的实际收益。请补充同面积或同电极数条件下的定量对照，并说明降低互连数是否带来了单条读出线失效影响 32 个电极的新风险。
+2. 文中第 2 页第 57–70 行，作者称此前尚无通过高良率工业流程制造的柔性多路复用器件，但已列入参考文献的 [Xie et al.](https://doi.org/10.1016/j.scib.2025.11.030) [28] 报告了工业规模产线、4,096 个电极及 44 sites/mm²；[Jung et al.](https://doi.org/10.1038/s41928-025-01509-9) [27] 有 65,536 个可寻址位点，最多可同时读出 1,024 个；[Fan et al.](https://www.nature.com/articles/s44385-026-00103-8) [16] 报告了 5,376 通道集成系统。本文 200 μm 的电极间距对应 25 sites/mm²（第 4 页第 118–125 行）。请在创新性论述中明确比较这些工作，说明本研究的实际优势，并限定“首次”这一表述的适用范围。
 
-3. 文中第 2 页第 57–70 行，作者认为此前没有通过高良率工业流程制造的柔性多路复用器件，但已引用的 [NeuroCam 文献 [28]](https://doi.org/10.1016/j.scib.2025.11.030) 报告了工业规模产线、4,096 电极和 44 sites/mm²，均不能忽略；本文 200 μm 间距对应 25 sites/mm²（另见第 4 页第 118–125 行）。请对比两项工作的实际制造规模、良率定义、位点密度、噪声、商用读出兼容性和慢性验证，将创新点限定在有直接证据支持的方面。
+3. 文中第 3 页第 71–74 行，作者以既有阵列在不同频带测得的噪声支持本工作的“低噪声”创新性，并在第 4 页第 149–150 行、第 7 页第 236–245 行分别报告 TFT 热噪声和 NI/Intan 系统噪声，但这些结果的采样模式和噪声积分频带并不一致。第 19 页第 644–653 行仅说明在接地 PBS 中对逐电极时间序列去趋势并积分 PSD，未说明测量时 TFT 是持续导通还是动态扫描，也未报告 62.5 kS/s 原始读出线信号的噪声水平、解复用方法及带外噪声的混叠影响。请详细说明噪声测试流程，分别报告原始读出线信号与解复用后逐电极信号的噪声，并说明动态扫描是否引入额外噪声。请在同一阵列、相同接地条件和统一的 10–200 Hz 频带下比较 NI 与 Intan，并按相同频带与相关文献比较。NI 的积分噪声从 1–975 Hz 的 64.2 ± 24.6 μV rms 降至 10–975 Hz 的 22 ± 11.7 μV rms；请单独报告 1–10 Hz 噪声，说明该频带对慢皮层电位记录的影响，并解释选择 10 Hz 下限的依据。
 
-4. 文中第 3 页第 71–74 行，作者将既有千通道阵列的 16.5、58 和 63 μV rms 噪声列为现状，但这些数值对应不同积分频带、测试介质和采集架构，不能直接构成本文“低噪声”优势的基线。请逐项列出原文频带和测量边界，并用统一频带及相同统计口径重新比较。
+4. 文中第 3 页第 98–103 行，作者以 Londoño-Ramírez et al. [22] 关于 a-IGZO 的无细胞毒性结果支持本文材料安全性，请补充完成器件的细胞毒性与植入组织反应实验。
 
-5. 文中第 3 页第 75–93 行，作者认为现有方案依赖定制采集 IC、成本和开发周期阻碍传播，随后在第 11 页第 391–393 行称本文无需定制采集系统，但本方案仍使用自制电平转换板、Pico 控制板、移位寄存器、适配板和软件（第 18 页第 587–603 行）。请将结论收窄为“无需自行设计模拟采集/ADC 芯片”，并公开板卡 BOM、原理图、固件、接线、成本、组装与调试时间，以支撑“易于采用”的主张。
+5. 文中第 3 页第 100–105 行，作者以另一种薄膜微处理器的 81% 功能良率支持工艺成熟，但其版图面积、器件数量和合格标准与本文阵列不同；第 4 页第 139–143 行又报告 ACF 键合后全功能阵列良率仅为 61%，并将栅氧化层击穿归因于键合时的静电放电。请分别给出 1,024 和 3,072 电极阵列在键合前后的全功能良率，解释良率下降的原因，并说明 61% 的全功能良率如何支持规模化制造的结论。
 
-6. 文中第 3 页第 98–103 行，作者以既有 a-IGZO 研究 [22] 的无细胞毒性结果支持本文材料安全性，但完成器件还包含 Ti/Ir、SU-8、ACF 和激光加工界面，不能由半导体材料结果直接外推。请限定这项引文的适用范围，或补充完成器件的浸提、细胞毒性与植入组织反应实验。
+6. 文中第 4 页第 135–137 行，作者以 9 μm 聚酰亚胺基底说明器件贴合性，但表 1 报告的完成器件厚度约 11 μm，并未给出大面积阵列的实测弯曲刚度和贴合程度。请提供总厚度截面、最小弯曲半径，并补充弯曲前后电性能比较的实验。
 
-7. 文中第 3 页第 100–105 行，作者引用另一种薄膜微处理器的最高 81% 功能良率来说明工艺成熟，但该电路的版图面积、器件数量和合格标准未必与 1,024/3,072 电极阵列相同。请只将其作为代工能力背景，另给出本文同版型、同判据的跨晶圆和跨批次良率。
+7. 文中第 4 页第 144–150 行，作者报告 TFT 关态电流约 28.8 pA，并据此得到 −98.9 dB 串扰，请解释该数据与后文干态 −27.7 dB、琼脂 −25 至 −29 dB 的实测结果的区别，并解释串扰水平不同的原因。
 
-8. 文中第 4 页第 122–131 行，作者称阵列对全部电极“同时采样”，但同一读出线上的 32 个电极实际按时隙顺序取样，在 15 kHz 切换下跨 32 位点存在约 2.1 ms 的时间跨度。请给出完整时序图、每电极时间戳与跨通道对齐方法，并量化快速诱发电位或传播波的时间定位误差。
+8. 文中第 4 页第 156–160 行，作者报告阵列在 60 °C、持续偏置浸泡后电极—TFT 阻抗升高，但未说明这种变化对记录质量的影响。请向新阵列和老化阵列施加相同的低幅度标准信号，比较不同频率下的记录幅度、相位、噪声及失效电极比例，并给出判定电极失效的阻抗阈值。
 
-9. 文中第 4 页第 126–131 行，作者以每电极至少 400 S/s 满足 1–200 Hz 的奈奎斯特条件，但在恰好两倍采样率附近没有抗混叠过渡带，且原始读出线的高频噪声可在解复用后折入目标频段。请给出实际模拟与数字滤波设置、不同复用比下的噪声折叠测量，以及距离 200 Hz 上限的有效通带裕量。
+9. 文中第 5 页第 174–181 行，作者称采样时钟相对于 TFT 选通沿留有稳定延迟，但没有给出切换毛刺的幅度、持续时间、ADC 取样孔径或延迟裕量。请展示高速原始波形和不同延迟下的误差，说明是否在稳定段取样、丢弃或平均切换后的数据。
 
-10. 文中第 4 页第 132–140 行，作者把背板称为工业制造的高良率器件，但电极、SU-8、ACF 连接与激光剥离均在后加工完成。请报告背板出厂、金属电极加工、封装、ACF 键合、剥离各步骤前后的同器件电测通过率，分离代工背板良率与完整阵列良率。
+10. 文中第 5 页第 188–190 行，作者将干态串扰指向补充图 2，并在第 6 页第 192–194 行将双区琼脂模型指向补充图 3；但补充图 2 实际展示双凝胶装置，补充图 3 才展示干态串扰（补充材料第 40–53 行）。请核对并更正图号。
 
-11. 文中第 4 页第 135–137 行，作者以 9 μm 聚酰亚胺基底说明器件贴合性，但表 1 报告的完成器件厚度约 11 μm，并未给出大面积阵列的实测弯曲刚度和贴合程度。请提供总厚度截面、最小弯曲半径、弯曲前后电性能、植入时褶皱或悬空面积的定量结果。
+11. 文中第 6 页第 210–229 行，作者认为 Ir 电极主要通过电容而非电荷转移耦合，因此自带串联隔直功能，但未解释电极开路电位、有限法拉第漏电及读出输入偏置电流怎样共同决定实际直流偏移。请补充包含电荷转移电阻、双电层/CPE、溶液电阻、TFT 导通电阻和输入阻抗的电路模型，并给出对直流偏移和低频增益的可检验预测。
 
-12. 文中第 4 页第 139–143 行，作者报告 ACF 键合后仅 61% 的阵列达到“全部电极—TFT 对零缺陷”，但未给出键合前良率、按版型划分的分母、位点级良率以及不满足零缺陷标准的器件是否仍可使用。请同时报告 1,024/3,072 版型的全功能器件率、每片器件的可用电极数与缺陷分布，并说明测试和判废阈值（另见第 5 页图 1d，第 165–173 行）。
+12. 文中第 6 页第 217–235 行，作者将低直流偏置归因于 Ir 电极，却未在电极面积、TFT、走线和封装一致的条件下与 Au、Pt 等常用材料比较。请制作几何尺寸一致的 Au、Pt 和 Ir 阵列，比较 CV、EIS、开路电位、切换时的偏置、噪声、信号增益和老化漂移，以验证材料选择的作用。请同时与 Jung et al. [27] 的 TiN 电容性界面、Chiang et al. [18] 通过电极表面绝缘层实现的电容耦合方案进行对比，说明本文 Ir 界面的具体优势。
 
-13. 文中第 4 页第 140–143 行，作者将栅氧化层击穿归因于键合时静电放电，但未提供键合前后同一 TFT 的 I–V、击穿位置或静电电压记录，不能排除机械或热应力。请补充 ACF 型号、对位、压力、温度、保压时间、防静电与接地流程，以及防护前后的失效分析和良率。
+13. 文中第 6 页第 222–230 行，作者以循环伏安曲线没有明显氧化还原峰、极低频 EIS 没有电阻平台为依据，认为电极界面“无电荷转移”，但这一推断的适用范围尚不明确。请解释两项测试分别能排除哪些电荷转移过程，并说明该结论是否仅适用于所测电位范围、频率范围和检测灵敏度。
 
-14. 文中第 4 页第 144–150 行，作者报告 TFT 关态电流约 28.8 pA，并据此得到 −98.9 dB 串扰，但这只是关断漏电对应的隔离估算，不等同于完整阵列在高速切换和组织介质中的串扰。请列出计算式、测试电压、样本量与测量下限，并与后文干态 −27.7 dB、琼脂 −25 至 −29 dB 的实测结果分别标注机理。
+14. 文中第 6 页第 222–230 行，作者将电极—TFT 阻抗模型指向补充图 4，但该模型实际位于补充图 5；第 8 页第 288–296 行又将 256 电极高速子集实验指向补充图 5，实际应为补充图 4（补充材料第 71–74 行）。请核对并更正两处图号。
 
-15. 文中第 4 页第 149–150 行，作者只对 TFT 导通电阻估算了 1–200 Hz 范围内约 123 nV rms 的热噪声，但完整系统实测噪声高出两个数量级以上，该频带也未覆盖 NI 完整阵列的 10–975 Hz 或高速子集模式。请分别测量短接输入、控制板加线缆、干态器件和 PBS 中器件的噪声谱，并报告各运行模式的可用频带及带外噪声折叠。
+15. 文中第 6 页第 230–235 行，作者报告 NI DAQ 和 Intan 测得的读出线内直流偏置跨度为 2.29 ± 1.12 mV，但第 19 页第 635–643 行的方法先从每条线上 32 个电极的偏置中减去该线均值。这一处理不能证明整条线的绝对输入偏置都落在 Intan 的 ±5 mV 范围内。请报告去均值前各读出线的偏置极值和饱和通道比例，并说明前端高通设置对直流偏置测量的影响。
 
-16. 文中第 4 页第 151–155 行，作者报告了一片 1,024 电极器件的 EIS，只有两个电极低频谱略有变化，但单片数据不能证明工业批次的界面一致性。请提供多片阵列、两种版型和多个批次的阻抗分布、异常电极判据与频率相关性。
+16. 文中第 7 页第 254–258 行，图 2 图注将 CV 和 EIS 两个面板均标为“(c)”，随后跳到“(e)”，且写有“with lo input range of ± 5mV”。请将第二个“(c)”改为“(d)”、修正“lo”，并统一单位前空格及子图标号。
 
-17. 文中第 4 页第 156–160 行，作者报告 60 °C、持续偏置浸泡时电极—TFT 阻抗逐渐上升，却没有检验上升对实际记录的影响。请向新阵列及老化阵列施加相同的低幅度标准信号，比较不同频率下的记录幅度、相位、噪声和失效电极比例，并建立阻抗变化与可用性的判据。
+17. 文中第 8 页第 270–280 行，作者用 C2 胡须偏转展示 S1/S2 诱发反应，但未说明为何选择 C2 作为代表。请说明 C2 的选择依据，并报告其他受刺激胡须的响应是否具有相同的空间分布和信噪比。
 
-18. 文中第 5 页第 161–163 行，作者将 60 °C 下 65 天无封装失效换算为 37 °C 下约 320 天，但未报告 Arrhenius 活化能、失效定义和独立器件重复数，单一加速温度也无法验证失效机理不变。请提供公式和参数来源，增加至少一个温度点，或将 320 天明确表述为模型假设下的等效时长。
+18. 文中第 10 页第 328–365 行，作者将 Intan 头端接入描述为简便方案。第 18 页第 594–603 行的方法已说明，Pico 经移位寄存器与电平转换器产生 TFT 所需的选通信号，并利用 Open Ephys 的采样时钟同步复用；但尚未给出 −0.6/+2 V 电平对应的供电轨来源、实际选通边沿与 ADC 取样时刻的关系及异常切换时的保护措施。请补充完整的供电与共地方案、时序图、同步误差和输入级/TFT 的限流或过压保护测试。
 
-19. 文中第 5 页第 161–163 行，作者同时报告阻抗上升和“无封装失效”，两项判断之间的关系不清。请展示阻抗幅值与相位、漏电流、栅绝缘、导线短路及封装外观的完整时间曲线，并说明怎样区分电极界面老化与液体侵入。
+19. 文中第 10 页第 340–348 行，作者认为 Ir 界面的等效电容与 Intan 的 12 pF 输入电容不存在失配，但所举的 1 nF（10 kHz）和 200 nF（0.1 mHz）并非所称 0.1–1,000 Hz 相关频带内的端点数值，且常相位元件的等效电容随频率变化。请定义何种电容比或信号衰减程度构成“失配”，并给出相关记录频带内的界面阻抗、信号增益和相位数据，说明 Ir 界面为何满足该条件。
 
-20. 文中第 5 页第 174–181 行，作者用 PBS 中的 63 Hz、2 mVpp 正弦输入显示复用波形可重建（输入参数见第 7 页图 2a 图注，第 248–250 行），但单频、单幅度曲线不足以支持“无明显失真或衰减”。请测量全目标频带内的增益、相位、谐波失真、阶跃响应和通道间差异，并包括不同电极源阻抗及偏置条件。
+20. 文中第 10 页第 349–365 行，作者依据 Intan 内置三阶 Butterworth 滤波器的 20.5 kHz 截止频率，估算信号在 64.7 μs 后建立至 98.2%、残留串扰约为 −35 dB，但尚未实测实际阵列中滤波器引起的时隙间串扰。请对相邻选通电极施加已知幅度差或电压阶跃，测量 ADC 取样时刻的残留信号，并比较滤波器设置变化对串扰的影响。
 
-21. 文中第 5 页第 174–181 行，作者称采样时钟相对于 TFT 选通沿留有稳定延迟，但没有给出切换毛刺的幅度、持续时间、ADC 取样孔径或延迟裕量；−0.6 至 +2 V 控制信号相对于微伏级神经信号尤其需要验证。请展示高速原始波形和不同延迟下的误差，说明是否在稳定段取样、丢弃或平均切换后的数据。
+21. 文中第 10 页第 349–365 行，作者讨论了滤波器建立时间与单电极采样率的权衡，却未说明这一约束如何应用于 1,024 电极的急性 NI 实验和慢性 Intan 实验（另见第 8 页第 263–269 行、第 13 页第 413–418 行）。请给出各模式的选通周期、取样时刻和实测残留串扰，解释建立时间如何限制单电极采样率，并说明采样率的选择依据。
 
-22. 文中第 5 页第 182–190 行，作者报告相邻异读出线电极的干态串扰中位数 −27.7 dB、同线串扰未能分辨，但“未能分辨”依赖测量下限，且干态与后文琼脂条件的幅度、参考和耦合路径不同，不能合成一个“低串扰”指标。请按同线、异线、相邻、边界和远端位点给出统一幅度/频率下的串扰矩阵、电极对数、完整分布与检测下限。
+22. 文中第 11 页第 367–375 行，作者报告在两只大鼠中使用 3,072 电极阵列进行急性记录，但其中一次放置损坏了 96 条读出线中的 5 条，可能影响约 160 个电极。请分别报告两次实验实际可用的读出线和电极数，并分析断线原因。
 
-23. 文中第 5 页第 188–190 行，作者把干态串扰指向补充图 2，又在第 6 页第 192–194 行把双区琼脂模型指向补充图 3，但 PDF 第 26 页补充材料第 40–42 行的图 2 实为双凝胶装置，PDF 第 27 页补充材料第 48–53 行的图 3 才是干态串扰。请互换这两处正文图号，并核查所有正文与补充材料的交叉引用。
+23. 文中第 11 页第 387–390 行，作者认为电极密度下降导致胡须解码性能降低，但子采样也可能同时改变覆盖面积、电极数和二维间距。请分别在固定覆盖面积和固定电极数的条件下进行消融分析，报告选点掩膜、各胡须类别的试次数及逐动物误差，以区分这些因素的贡献。建议引用 [Duraivel et al.](https://doi.org/10.1038/s41467-023-42555-1)，并参考其空间子采样分析。
 
-24. 文中第 6 页第 191–205 行，作者用两个独立驱动的琼脂区域报告 −25.1 ± 5.1 dB 和 −28.5 ± 5.0 dB 串扰，但方法排除了两区边界两侧各四行电极（另见第 18 页第 604–616 行），因此没有测试最关乎空间分辨率的最近邻位点。请加入边界电极、点源扫描和哑电极对照，分别量化组织体积传导、参考拾取及线路串扰。
 
-25. 文中第 6 页第 203–209 行，作者将约 5% 的相干幅度泄漏换算为约 8.8 μV rms，并认为它接近噪声底、不限制信号保真度，但相干串扰可在试次平均后保留并造成弱源定位或解码偏差。请用强弱信号共存、多幅度、多频率和多距离组合实测串扰矩阵及定位误差，不要把单次噪声均方根直接作为“无影响”判据。
+24. 文中第 13 页第 412–418 行，作者报告慢性稳定性采用两只小鼠中的 1,024 电极版本，并解释其脑尺寸较小，但未说明为何急性大鼠 3,072 电极阵列没有进行相同的慢性测试。请交代跨物种及版型选择依据。
 
-26. 文中第 6 页第 204–206 行，作者依据泄漏与边界距离无关、且与源信号锁相，排除体积传导和参考拾取，但两大琼脂区、参考电极位置与有限空间采样不足以唯一确定耦合路径。请改变参考位置、导电介质几何与接地方式，并用等效电路或电场模型验证这一归因。
+25. 文中第 13 页第 419–425 行，作者称 3D 打印头柱和保护罩允许小鼠在家笼内自由活动，但未报告头柱、玻璃窗、保护罩和连接线的尺寸及质量。请补充这些部件的设计参数，并提供行为观察或定量结果，说明植入与连接结构是否限制小鼠活动。
 
-27. 文中第 6 页第 210–229 行，作者认为 Ir 电极主要通过电容而非电荷转移耦合，因此自带串联隔直功能，但未解释电极开路电位、有限法拉第漏电及读出输入偏置电流怎样共同决定实际直流偏移。请补充包含电荷转移电阻、双电层/CPE、溶液电阻、TFT 导通电阻和输入阻抗的电路模型，并给出对直流偏移和低频增益的可检验预测。
+26. 文中第 15 页第 506–509 行，作者称 15 kHz/读出线、32:1 复用可得 244 Hz/电极带宽，但每电极采样率为 468.75 S/s，其奈奎斯特频率为 **234.375 Hz**，与第 10 页第 359–361 行所述 234 Hz 一致。请修正算术错误。
 
-28. 文中第 6 页第 217–235 行，作者把低直流偏置归因于 Ir 材料，却没有在几何面积、TFT、走线和封装一致的条件下与 Au、Pt 等金属对照。请制作等尺寸 Au/Pt/Ir 阵列，比较 CV、EIS、开路电位、时隙切换偏置、噪声、信号增益和老化漂移，以证明材料选择而非读出或去均值处理是关键因素；还应讨论已有 TiN 电容性界面的相关工作 [27]。
+27. 文中第 16 页第 515–524 行，作者将目前的 32:1 设计外推为使用 1,024 个 Intan 输入即可连接 32,768 个电极，但未考虑行选控制线、连接器、数据吞吐、供电、串扰、产率及植入尺寸随规模增长的代价。请提供系统级扩展预算和可制造性模型，或把该数字明确标为理论寻址容量而非已验证规模。
 
-29. 文中第 6 页第 222–230 行，作者以循环伏安无明显氧化还原峰和极低频 EIS 无电阻平台支持“无电荷转移”，但这只能说明在当前电位窗、时间尺度和检测下限内以电容行为为主；低频 EIS 仅测四个电极（另见 PDF 第 29 页补充材料第 71–74 行）。请报告 CV 电位窗、扫描速率依赖、CPE 的 Q 与指数、拟合残差、Rct 可检测上限及跨器件重复，收敛“纯电容”的措辞。
+28. 文中第 16 页第 525–537 行，作者称该平台有望广泛用于研究和临床，但证据仅来自麻醉啮齿动物的硬脑膜外记录，缺少更大动物、清醒长期记录、组织反应、临床连接及安全验证。请收敛临床转化措辞，并明确相对于 4,096 通道 TFT 阵列、5,376 通道集成系统和同复用比专用 ROIC 的优势与性能取舍（参见 [Xie et al.](https://doi.org/10.1016/j.scib.2025.11.030) [28]、[Fan et al.](https://www.nature.com/articles/s44385-026-00103-8) [16]、[Huang et al.](https://doi.org/10.1109/JSSC.2026.3711437)）。
 
-30. 文中第 6 页第 222–230 行，作者把电极—TFT 阻抗拟合为 CPE 串联导通电阻，但正文指向补充图 4，而实际等效电路在 PDF 第 29 页补充材料第 71–74 行的图 5；补充图 4 是高速子集实验。请更正图号，并在模型中清楚列出溶液电阻与所有拟合参数。
+29. 文中第 20 页第 713 行至第 21 页第 715 行，作者报告测试了小脑螺钉、接地和阵列集成参考三种配置，并选用噪声最低的一种，但未说明各实验实际采用的参考配置。请逐项注明配置，并报告三种配置在相同条件下的噪声比较。
 
-31. 文中第 6 页第 230–235 行，作者报告采用输入范围 ±200 mV 的通用 NI DAQ 和 ±5 mV 的 Intan 电生理 IC 得到 2.29 ± 1.12 mV 的读出线内偏置跨度，但方法先减去每条线的均值（另见第 19 页第 635–643 行），不能证明整条线的绝对偏置都落在 Intan 输入范围内。请报告原始输入电压、每线极值、饱和通道比例及体内记录偏置，并说明前端高通设置对所谓“直流偏置”测量的影响。
+30. 补充材料第 4–8 行，作者将阵列写为“1,204 electrodes”，与正文的 1,024 电极版型不符。请核对并更正。
 
-32. 文中第 7 页第 236–245 行，作者报告 NI 和 Intan 的体外噪声，却没有清楚写明图 2f 是否在与体内实验相同的高速 TFT 选通、复用比、前端设置和稳定段取样条件下测得（另见第 18 页第 581–603 行、第 19 页第 644–653 行）。请明确逐项测试时序，并在同一阵列上对照静态选通与动态复用噪声；若条件不同，不应与其他研究的动态复用结果直接排名。
+31. 文中第 25 页表 1（表题第 879–880 行），作者将本文的“Scaled fabrication”标为 Yes、Xie et al. [28] 标为 No，但后者报告了工业规模产线，现有二元分类缺少统一判据。请给出基板面积、制造流程、产量、跨批良率和全功能判据，并按相同标准重新评价各项工作。
 
-33. 文中第 7 页第 236–243 行，作者报告 NI 的 1–975 Hz 噪声为 64.2 ± 24.6 μV rms，而删去 1–10 Hz 后降为 22 ± 11.7 μV rms，说明低频贡献极大；只展示后者可能掩盖慢皮层电位的限制。请给出 0.1–10、1–10、10–200、200–975 Hz 分段噪声及相应前端频率响应，说明 10 Hz 高通仅用于特定诱发任务还是系统固有限制。
+32. 文中第 25 页表 1（表题第 879–880 行），作者并列比较 Xu et al. [29] 的 2,500 个总电极、100 个体内验证电极和 28 天慢性记录，以及本文 3,072/1,024 两种阵列的数据，但各指标并不总是来自同一器件配置；表中也未纳入 [Fan et al.](https://www.nature.com/articles/s44385-026-00103-8) [16] 的系统。请按同一配置的实际验证结果重作表格，区分电极总数、同时读出数、实际可用数、噪声频带以及急性和慢性验证时长，并说明文献纳入标准。
 
-34. 文中第 7 页第 236–245 行，作者把 NI 的低频噪声主要归于电极—TFT 界面 1/f，但缺少采集器、线缆、参考、控制信号和盐水器件的分项测试。请在相同电极、相同频带下交替使用两套采集系统，分别报告输入短接、静态选通和动态复用 PSD，量化前端及复用噪声折叠的贡献。
+## Review comments in English
 
-35. 文中第 7 页第 240–245 行，作者报告 NI 为 22 ± 11.7 μV rms（10–975 Hz）、Intan 为 8.8 ± 4.6 μV rms（1–200 Hz），但频带和前端设置不同，不能直接比较。请使用同一片阵列、相同接地和输入条件，在共同的 **10–200 Hz** 频带重算两套系统的噪声，同时报告 1–200 Hz 和各系统完整可用频带的结果。
+1. On page 1, lines 13–22, you present recordings from 3,072 electrodes alongside three months of chronic stability. However, the former result comes from acute rat experiments, whereas the latter comes from chronic experiments with 1,024-electrode arrays implanted in mice. This juxtaposition may imply that the 3,072-electrode array has also undergone chronic validation. Please specify the array configuration, animal species, and validation period for each result in the abstract, and identify the array size used for chronic validation in Table 1 (page 25, lines 879–880).
 
-36. 文中第 7 页第 240–245 行，作者以所有电极的均值 ± 标准差概括噪声，但单片阵列内成百上千个电极不是独立器件重复，少数异常读出线也可能被平均掩盖。请逐电极、逐读出线、逐阵列及逐批次展示中位数、95/99 百分位、坏道比例和统计层级，并给出各系统同频带的分布图。
+2. On page 2, lines 57–70, you state that no flexible multiplexed device had previously been manufactured through a high-yield industrial process. However, the already cited [Xie et al.](https://doi.org/10.1016/j.scib.2025.11.030) [28] report industrial-scale fabrication, 4,096 electrodes, and 44 sites/mm². [Jung et al.](https://doi.org/10.1038/s41928-025-01509-9) [27] provide 65,536 addressable sites, with up to 1,024 read out simultaneously, and [Fan et al.](https://www.nature.com/articles/s44385-026-00103-8) [16] report an integrated 5,376-channel system. The 200 μm pitch of the present array corresponds to 25 sites/mm² (page 4, lines 118–125). Please compare these studies explicitly when discussing novelty, identify the specific advantages of the present work, and qualify the scope of any claim of being the “first” system.
 
-37. 文中第 7 页第 243–246 行、第 8 页第 259–262 行，作者在图 2g 中比较多个有源阵列和 Neuropixels，却混合了表面电极、穿刺探针、传感晶体管、仅作选通的晶体管及不同系统边界。请对文献 [18]–[28] 的器件类型、静态或动态模式、噪声是否包含电极/前端/ADC、体内或体外测试和积分频带逐项标注，避免将不同指标画为同类性能点。
+3. On page 3, lines 71–74, you use noise values from earlier arrays measured over different frequency bands to support the claim of low noise. You also report TFT thermal noise on page 4, lines 149–150, and NI/Intan system noise on page 7, lines 236–245, although the sampling modes and integration bands differ. The methods on page 19, lines 644–653, describe detrending per-electrode time series and integrating their PSDs in grounded PBS, but do not state whether the TFTs were held on or dynamically scanned during noise measurements. The noise level of the raw 62.5 kS/s readout-line signal, the demultiplexing procedure, and possible aliasing of out-of-band noise are also unclear. Please describe the noise measurement procedure in detail and report noise both before demultiplexing at the readout line and after reconstruction of each electrode's signal, indicating any additional noise introduced by dynamic scanning. Please compare NI and Intan using the same array, grounding conditions, and a common 10–200 Hz band, and use matched bands when comparing with prior studies. NI integrated noise decreases from 64.2 ± 24.6 μV rms over 1–975 Hz to 22 ± 11.7 μV rms over 10–975 Hz. Please report the 1–10 Hz noise separately, explain its implications for slow cortical potentials, and justify the 10 Hz lower cutoff.
 
-38. 文中第 7 页第 243–246 行、第 8 页第 259–262 行，作者把文献 [18] 的约 58 μV rms 点绘在约 1,000 通道位置，但该 2–100 Hz 噪声来自 [Chiang 等](https://doi.org/10.1126/scitranslmed.aay4682) 的 **8×8、64 电极**大鼠实验，而约 1,008 电极是另一版型。请使用同一版型的通道数与噪声作为一个数据点，或明确脚注说明来自不同实验。
+4. On page 3, lines 98–103, you cite the absence of cytotoxicity reported by Londoño-Ramírez et al. [22] for an earlier a-IGZO device as support for the safety of the present materials. Please provide cytotoxicity data for the completed device and characterize the tissue response after implantation.
 
-39. 文中第 7 页第 254–258 行，作者在图 2 图注将 CV 和 EIS 两个面板均标为“(c)”，随后跳到“(e)”，且写有“with lo input range”。请将第二个“(c)”改为“(d)”、修正“lo”，并统一单位前空格及子图标号。
+5. On page 3, lines 100–105, you cite an 81% functional yield for a different thin-film microprocessor as evidence of process maturity, although its layout area, device count, and acceptance criteria differ from those of these arrays. On page 4, lines 139–143, you report only a 61% yield of fully functional arrays after anisotropic conductive film (ACF) bonding and attribute gate-oxide breakdown to electrostatic discharge during bonding. Please provide the full-array yields before and after bonding separately for the 1,024- and 3,072-electrode designs, explain the yield loss, and clarify how a 61% full-array yield supports the claim of scalable manufacturing.
 
-40. 文中第 8 页第 259–262 行，作者在图 2g 为 [26] 标“≤139 Hz”、为 [28] 标“≤125 Hz”，但未给出明确低频截止和原始数据来源；[24] 的原文噪声还由 32.3 pA rms（2–4500 Hz）换算为约 6 μV rms。请在图注逐点列出原文图表、积分上下限、单位换算和测试模式；对不能核实的频带不要用作定量排序。
+6. On page 4, lines 135–137, you attribute conformability to the 9 μm polyimide substrate, whereas Table 1 gives a completed-device thickness of approximately 11 μm. The bending stiffness and degree of cortical conformity of the large array have not been measured. Please provide a cross-section showing the total device thickness, the minimum bending radius, and a comparison of electrical performance before and after bending.
 
-41. 文中第 8 页第 259–262 行，作者以假设的 200 μVpp 信号计算图 2g 的 SNR，但这不是各研究实际记录到的体内诱发信号。请将其标为标准化示意指标，展示换算公式，并与真实生理 SNR、不同频带噪声分开表述。
+7. On page 4, lines 144–150, you infer −98.9 dB crosstalk from an approximately 28.8 pA TFT off-state current. Please clarify how this estimate relates to the later measured crosstalk of −27.7 dB in dry conditions and approximately −25 to −29 dB in agar, and explain the mechanisms responsible for the differing values.
 
-42. 文中第 8 页第 263–274 行，作者报告 1,024 电极急性 NI 记录来自三只大鼠，但未逐动物列出使用阵列数、可用电极数、刺激次数及响应变异。请以动物和器件为独立统计单位报告主要结果，避免以通道数替代生物学重复数。
+8. On page 4, lines 156–160, you report an increase in electrode–TFT impedance after immersion at 60 °C under continuous bias, but do not establish its effect on recording quality. Please apply the same low-amplitude calibrated signals to new and aged arrays, compare recorded amplitude, phase, noise, and the fraction of unusable electrodes across frequencies, and specify an impedance threshold for defining electrode failure.
 
-43. 文中第 8 页第 263–269 行，作者称 62.5 kS/s/读出线对应 10–975 Hz/电极，却未说明 32:1 后 **1953.125 S/s/电极**的时隙边界和时钟同步；商不是整数本身并非问题。请列出每轮 32 时隙的采样/选通关系、切换后弃置或平均样本数、丢样检测和时间戳；同时解释为何在急性结果中不分析 10 Hz 以下信号。
+9. On page 5, lines 174–181, you state that sampling occurs after a settling delay following TFT selection, but do not quantify the amplitude or duration of switching transients, the ADC sampling aperture, or the timing margin. Please show raw high-speed waveforms and errors as a function of sampling delay, and clarify whether samples acquired during settling are discarded or averaged.
 
-44. 文中第 8 页第 270–280 行，作者以 C2 胡须偏转展示 S1/S2 诱发反应，但 C2 是面部胡须的排/列编号，不是皮层区；压电驱动和麻醉状态也可能影响早期电位。请交代选择 C2 与其他胡须的理由、刺激顺序、实际麻醉方案、驱动电压和触发抖动，并加入空载、远离动物及假刺激对照。
+10. On page 5, lines 188–190, you cite Supplementary Fig. 2 for dry-state crosstalk and, on page 6, lines 192–194, Supplementary Fig. 3 for the two-region agar model. Supplementary Fig. 2 actually shows the dual-gel setup, whereas Supplementary Fig. 3 shows dry-state crosstalk (Supplementary Information, lines 40–53). Please check and correct both figure citations.
 
-45. 文中第 8 页第 275–296 行，作者报告 70–200 Hz 高伽马、200–600 Hz 高频振荡和 256 电极高速子集最高 3.9 kHz 的诱发活动，但缺少排除压电、电缆运动和 TFT 切换伪迹的实验。请报告相同驱动波形但不接触胡须的对照、无动物或盐水对照、响应潜伏期与空间局域性统计；若将 600–3900 Hz 称为多单元活动，还需独立生理验证。
+11. On page 6, lines 210–229, you propose that Ir electrodes couple predominantly capacitively rather than through charge transfer and therefore provide intrinsic series DC blocking. However, the contributions of open-circuit potential, finite Faradaic leakage, and readout input-bias current to the measured DC offset remain unclear. Please provide a circuit model that includes charge-transfer resistance, the double layer or constant-phase element (CPE), solution resistance, TFT on-resistance, and input impedance, together with testable predictions for DC offset and low-frequency gain.
 
-46. 文中第 8 页第 288–296 行，作者把 256 电极子集的高带宽结果指向补充图 5，但 PDF 第 28 页补充材料第 59–66 行显示该结果在补充图 4，补充图 5 是 EIS 模型。请更正引用，并明确全阵列 1.95 kS/s/电极与子集约 7.81 kS/s/电极的数据不可混用。
+12. On page 6, lines 217–235, you attribute the low DC offset to Ir electrodes, but do not compare Ir with commonly used Au or Pt under matched electrode area, TFT, interconnect, and encapsulation conditions. Please fabricate geometrically matched Au, Pt, and Ir arrays and compare cyclic voltammetry (CV), electrochemical impedance spectroscopy (EIS), open-circuit potential, switching-induced offset, noise, signal gain, and aging drift to establish the role of electrode material. Please also compare the present Ir interface with the capacitive TiN interface used by Jung et al. [27] and the insulating-layer-mediated capacitive coupling used by Chiang et al. [18], clarifying its specific advantages.
 
-47. 文中第 8 页第 297–303 行，作者用 LDA 预测受刺激胡须并报告高伽马表现最佳；方法虽称特征标准化在训练折内完成（第 21 页第 728–751 行），但按试次随机六折仍可能混入同一刺激块或会话的慢变状态。请逐动物报告绝对 balanced accuracy、类别/试次数、特征数、置信区间、置换次数及多重比较处理，并补充留出时间块或会话的验证。
+13. On page 6, lines 222–230, you infer “no charge transfer” from the absence of prominent redox peaks in cyclic voltammetry and of a resistive plateau in very-low-frequency EIS. The scope of this inference is unclear. Please explain which charge-transfer processes each measurement can exclude and whether the conclusion is limited to the tested potential and frequency ranges and the sensitivity of the measurements.
 
-48. 文中第 9 页第 304–307 行，作者称频率越高皮层活动越局域，但主要依据热图直观判断，且不同频带 SNR 和滤波瞬态不相同。请按动物和频带测量空间半峰宽、相关长度或源定位误差，并报告置信区间。
+14. On page 6, lines 222–230, you cite Supplementary Fig. 4 for the electrode–TFT impedance model, although the model appears in Supplementary Fig. 5. Conversely, the 256-electrode high-bandwidth subset discussed on page 8, lines 288–296, is cited as Supplementary Fig. 5 but appears in Supplementary Fig. 4 (Supplementary Information, lines 71–74). Please check and correct both figure references.
 
-49. 文中第 10 页第 318–325 行，作者在图 3 图注称高速模式的单电极采样率为 7.8 kHz，但正文第 8 页第 288–294 行主要报告带宽上限 3.9 kHz，二者分别是采样率与奈奎斯特上限，容易混淆。请在图注和正文同时列出所选电极数、每条读出线采样率、每电极采样率及有效分析频带。
+15. On page 6, lines 230–235, you report a within-line DC-offset span of 2.29 ± 1.12 mV measured with the NI DAQ and Intan systems. The method on page 19, lines 635–643, first subtracts the mean offset of each readout line from its 32 electrodes. This processing does not demonstrate that the absolute input offsets of the line remain within Intan's ±5 mV range. Please report the pre-subtraction offset extrema for each line, the fraction of saturated channels, and the effect of the front-end high-pass settings on DC-offset measurement.
 
-50. 文中第 10 页第 328–339 行，作者将 3,072 电极接入三个 Intan RHD 头端称为首个可融入常规流程的多千通道 μECoG 系统，但 [NeuroCam [28]](https://doi.org/10.1016/j.scib.2025.11.030) 已有 4,096 电极，[BISC [27]](https://doi.org/10.1038/s41928-025-01509-9) 有 65,536 个可寻址位点、最多 1,024 个并行读出。请明确本工作的“首次”仅指所用商用 Intan 链路与该复用架构的组合，并按电极总数、实际并行读出数、位点密度和采集链逐项比较，避免暗示此前无更大系统。
+16. On page 7, lines 254–258, the Figure 2 legend labels both the CV and EIS panels “(c)” and then proceeds to “(e).” It also contains the phrase “with lo input range of ± 5mV.” Please relabel the second “(c)” as “(d),” correct the typographical error, and use consistent spacing between values and units and consistent panel labels throughout the legend.
 
-51. 文中第 10 页第 328–365 行，作者把 Intan 头端接入描述为简便方案，但未在系统结果中说明谁产生 −0.6/+2 V 控制电平、怎样把选通边沿锁定于采样时钟以及异常切换是否会损伤输入级、TFT 或组织；方法虽列出 Pico、移位寄存器与电平转换器（第 18 页第 594–603 行），仍缺电气安全裕量。请提供完整时序、共地和供电方案、上/掉电顺序、限流/过压保护及同步误差测试。
+17. On page 8, lines 270–280, you use deflection of whisker C2 to illustrate evoked responses in S1 and S2, but do not explain why C2 was chosen as the representative stimulus. Please state the selection criterion and indicate whether stimulation of the other whiskers produced comparable spatial response patterns and SNRs.
 
-52. 文中第 10 页第 340–348 行，作者称 Ir 界面等效电容相对于 Intan 输入 12 pF 不存在失配，但所举的 1 nF@10 kHz 与 200 nF@0.1 mHz 不在其宣称的 0.1–1000 Hz 相关频带端点内，CPE 也不是固定电容。请提供包括线缆寄生、输入偏置与界面漏电的完整等效电路，并实测 1、10、100、200 Hz 的复阻抗、增益及相位。
+18. On page 10, lines 328–365, you describe interfacing the array to Intan headstages as straightforward. The methods on page 18, lines 594–603, indicate that a Pico drives the shift registers and level shifters used to generate TFT selection signals, with multiplexing synchronized to the Open Ephys sampling clock. However, the source of the supply rails needed for the −0.6/+2 V levels, the timing of selection edges relative to ADC sampling, and protections against abnormal switching remain unclear. Please provide the power-supply and common-ground scheme, a complete timing diagram, synchronization-error measurements, and tests of current-limiting or overvoltage protection for the input stage and TFTs.
 
-53. 文中第 10 页第 349–365 行，作者报告 Intan 内置三阶 Butterworth 滤波器最高截止频率 20.5 kHz，并估算 64.7 μs 后达到 98.2% 建立程度、残留串扰约 −35 dB，但未用真实电极电压阶跃测量这个最坏情况。请说明滤波器阶数是芯片固有特性还是可选设置，给出极点/截止频率及噪声代价，并用已知相邻电极偏置与幅度差测量取样瞬间的残留。
+19. On page 10, lines 340–348, you state that the effective capacitance of the Ir interface is not mismatched to Intan's 12 pF input capacitance. However, the cited values of 1 nF at 10 kHz and 200 nF at 0.1 mHz are not endpoints of the stated 0.1–1,000 Hz recording band, and the effective capacitance of a constant-phase element varies with frequency. Please define the capacitance ratio or degree of signal attenuation that would constitute a mismatch, and provide interface impedance, gain, and phase data over the relevant recording band to show why the Ir interface meets this criterion.
 
-54. 文中第 10 页第 349–365 行，作者描述滤波器建立时间与每电极采样率的权衡，但未把这一分析明确应用到 1,024 电极急性 NI 模式及慢性 Intan 模式（另见第 8 页第 263–269 行、第 13 页第 413–418 行）。请逐模式列出切换周期、模拟滤波设置、ADC 取样相位、切换后弃置或平均样本数、实际每电极采样率及实测串扰，说明两种 1,024 电极实验各自如何实现时序匹配。
+20. On page 10, lines 349–365, you use the 20.5 kHz cutoff of the Intan third-order Butterworth filter to estimate 98.2% settling after 64.7 μs and approximately −35 dB residual crosstalk, but do not measure filter-induced inter-slot crosstalk in the actual array. Please apply a known amplitude difference or voltage step to consecutively selected electrodes, measure the residual at the ADC sampling instant, and compare crosstalk under different filter settings.
 
-55. 文中第 11 页第 367–375 行，作者报告两只大鼠的 3,072 电极急性记录，其中一次放置造成 96 条读出线中的 5 条受损，即相应约 160 个电极无法正常读出，但正文仍以“全 3,072 电极记录”概括，且未交代超薄阵列的植入成功率与断线机理。请逐动物报告术前/术后的可用线和电极数、故障是否进入各项分析，并提供植入示意、受力区域、排线应变释放与改良操作流程。
+21. On page 10, lines 349–365, you discuss the trade-off between filter settling time and per-electrode sampling rate, but do not explain how this constraint applies to the acute 1,024-electrode NI experiment and the chronic 1,024-electrode Intan experiment (see also page 8, lines 263–269, and page 13, lines 413–418). Please report the selection period, sampling instant, and measured residual crosstalk for each mode. Please explain how settling time limits the per-electrode sampling rate and how the operating rates were chosen.
 
-56. 文中第 11 页第 380–382 行，作者用相邻采样电极最大差值 90.5 μVpp 和滤波器 1.8% 未建立比例得到约 1.61 μV“最大串扰”，但结果是模型估算的约 1.63 μVpp，不能直接与 8.8 μV rms 噪声比较，也不是体内实测最大值。请标明峰峰值单位、舍入与计算式，并用可控体内或植入状态注入信号验证相邻时隙泄漏。
+22. On page 11, lines 367–375, you report acute recordings with a 3,072-electrode array in two rats, but five of 96 readout lines were damaged during one placement, potentially affecting approximately 160 electrodes. Please report the number of functional readout lines and electrodes in each experiment and analyze the cause of line damage.
 
-57. 文中第 11 页第 383–387 行，作者报告 Intan 解码准确率低于 NI，却将比较放在系统性能叙述中；两系统数据来自不同动物、阵列及可能不同麻醉/刺激会话，无法把差异归于采集链。请在同一阵列、同一会话切换读出系统，或将差异描述为非配对观察，报告绝对 balanced accuracy、置信区间和动物间变异。
+23. On page 11, lines 387–390, you attribute reduced whisker-decoding performance to lower electrode density, although subsampling may also change coverage, electrode count, and two-dimensional spacing. Please perform ablations that separately hold coverage and electrode count constant, and report the selection masks, trial counts for each whisker class, and per-animal errors to distinguish these effects. Please consider citing [Duraivel et al.](https://doi.org/10.1038/s41467-023-42555-1) and their spatial-subsampling analysis.
 
-58. 文中第 11 页第 387–390 行，作者认为电极密度下降导致胡须解码变差，但子采样可能同时改变覆盖面积、电极数和二维间距。请分别固定覆盖面积与固定电极数进行消融，并报告每种选点掩膜、类别试次数和逐动物误差，才能区分密度、通道数和覆盖范围的贡献。
+24. On page 13, lines 412–418, you report chronic stability using 1,024-electrode arrays implanted in two mice and explain this choice by the smaller size of the mouse brain. However, you do not explain why the 3,072-electrode array used acutely in rats was not evaluated chronically. Please clarify the rationale for choosing different species and array configurations for the acute and chronic studies.
 
-59. 文中第 12 页第 407–409 行，作者在图 4f 图注称间距加倍对应电极数减半，但固定二维覆盖面积的均匀子采样通常约剩四分之一，除非只沿一个方向抽样。请给出各级电极选点图、两个方向的实际间距、有效电极数和覆盖面积，核对“密度”变量的定义。
+25. On page 13, lines 419–425, you state that the 3D-printed headpost and protective cap allow mice to move freely in their home cages, but do not report the dimensions or masses of the headpost, glass window, cap, and connecting cable. Please provide these design parameters and behavioral observations or quantitative measurements showing whether the implant and connection restrict spontaneous movement.
 
-60. 文中第 13 页第 412–418 行，作者报告慢性稳定性采用两只小鼠中的 1,024 电极版本，并解释其脑尺寸较小，但未说明为何急性大鼠 3,072 电极阵列没有进行相同的慢性测试。请交代跨物种及版型选择依据，并明确 90 天数据不能证明大阵列的封装、走线长度、机械负载和长期读出可靠性。
+26. On page 15, lines 506–509, you state that 15 kHz sampling per readout line with 32:1 multiplexing yields a 244 Hz bandwidth per electrode. The per-electrode sampling rate is 468.75 samples/s, giving a Nyquist frequency of **234.375 Hz**, consistent with the 234 Hz stated on page 10, lines 359–361. Please correct this arithmetic error.
 
-61. 文中第 13 页第 413–425 行，作者以两只小鼠约三个月的观察推断平台可长期工作，但样本量不足以估计器件失效率，也未给出每只动物的连续性能轨迹。请逐动物提供每次记录的可用电极、噪声、阻抗、诱发反应与中断情况，并将结果明确界定为可行性验证。
+27. On page 16, lines 515–524, you extrapolate the current 32:1 architecture to 32,768 electrodes using 1,024 Intan inputs. This projection does not account for the scaling of row-select controls, connectors, data throughput, power, crosstalk, manufacturing yield, or implant dimensions. Please provide a system-level scaling budget and manufacturability analysis, or clearly identify 32,768 as a theoretical addressable capacity rather than a validated device scale.
 
-62. 文中第 13 页第 419–425 行，作者报告 3D 打印头柱和保护罩使动物可在家笼内自由活动，但未给头柱、玻璃窗、保护罩与连接线的尺寸、质量及行为记录；慢性电生理记录仍在异氟烷麻醉下进行（另见第 20 页第 694–712 行）。请提供负载与体重比、居家活动/梳理指标和有线记录时的约束情况，不要把家笼可移动等同于清醒自由活动记录。
+28. On page 16, lines 525–537, you suggest broad research and clinical applicability, although the present in vivo evidence consists of epidural recordings in anesthetized rodents. Larger-animal or awake chronic recordings, tissue-response data, and clinical integration and safety evidence are lacking. Please moderate the clinical-translation claims and specify the advantages and trade-offs relative to the 4,096-channel TFT array of [Xie et al.](https://doi.org/10.1016/j.scib.2025.11.030) [28], the 5,376-channel integrated system of [Fan et al.](https://www.nature.com/articles/s44385-026-00103-8) [16], and the dedicated readout IC of [Huang et al.](https://doi.org/10.1109/JSSC.2026.3711437) with the same multiplexing ratio.
 
-63. 文中第 13 页第 428–436 行，作者以术后第 50 天体内 EIS 与体外 EIS 的谱形相近推断电极与 TFT 均完整，但作者也承认两种测量的参考/对电极不同，绝对数值不可直接比较。请对同一只动物在术后早期、第 50 天和第 90 天使用一致配置做纵向 EIS，并区分组织界面、电极和 TFT 的变化。
+29. On page 20, line 713, to page 21, line 715, you state that cerebellar-screw, ground, and array-integrated reference configurations were tested and that the quietest was selected. However, the reference used in each experiment is not identified. Please specify the configuration for each experiment and compare the noise obtained with all three configurations under matched conditions.
 
-64. 文中第 13 页第 437–448 行，作者用四肢机械刺激的诱发响应 SNR 证明长期信号稳定，但刺激幅度、参考电极、麻醉深度及接触压力随日期变化可能影响该指标。请报告 SNR 定义、基线和响应窗、每次刺激次数、逐动物置信区间及测试条件，并给出不依赖诱发刺激的静息噪声/信号指标。
+30. In the Supplementary Information, lines 4–8, you refer to “1,204 electrodes,” which is inconsistent with the 1,024-electrode configuration described in the main text. Please verify and correct the electrode count.
 
-65. 文中第 13 页第 443–453 行，作者报告慢性高伽马反应峰峰值可达 75 μV，却未排除压电器件、玻璃窗、硅胶或线缆运动产生的相干伪迹。请进行压电空载、器件离开动物、参考通道和刺激潜伏期对照，核实该频带信号在约 90 天后仍具有神经来源。
+31. In Table 1 on page 25 (caption, lines 879–880), you mark “Scaled fabrication” as “Yes” for the present work and “No” for Xie et al. [28], although their study reports an industrial-scale production line. This binary classification lacks a consistent criterion. Please specify substrate area, fabrication process, production volume, across-batch yield, and criteria for a fully functional device, and reassess the compared studies using the same standard.
 
-66. 文中第 13 页第 449–453 行，作者称 90 天后无读出线损失、只有 4 个电极无可测信号，却在第 14 页第 455–458 行称没有器件失效；两者需要一致的故障定义。请区分电极故障、读出线故障、封装破坏与 SNR 退化的阈值，公布与术前基线比较的逐时点失效率。
-
-67. 文中第 15 页第 470–479 行，作者总结“通道间无可辨串扰”，但前文已在干态及琼脂实验测得约 −27.7 dB 和 −25 至 −29 dB（第 5 页第 182–190 行；第 6 页第 200–209 行）。请按测试条件区分“同读出线未超过检测下限”与“相邻异线存在可测串扰”，并在摘要和讨论中使用实测系统级结果。
-
-68. 文中第 15 页第 494–505 行，作者以 90 天植入和加速老化展望年级寿命，但两只小鼠、单一老化温度与不同版型无法支持寿命分布。请明确 90 天是实验观察终点而非失效寿命，并把更长期、更多动物、栅极偏置条件和封装屏障测试列为尚待验证的要求。
-
-69. 文中第 15 页第 506–509 行，作者称 15 kHz/读出线、32:1 复用可得 244 Hz/电极带宽，但每电极采样率为 468.75 S/s，其奈奎斯特频率为 **234.375 Hz**，与第 10 页第 359–361 行所述 234 Hz 一致。请修正算术错误，并将“采样率”“奈奎斯特上限”和实际信号带宽分别写清。
-
-70. 文中第 16 页第 515–524 行，作者将目前的 32:1 设计外推为使用 1,024 个 Intan 输入即可连接 32,768 个电极，但未考虑行选控制线、连接器、数据吞吐、供电、串扰、产率及植入尺寸随规模增长的代价。请提供系统级扩展预算和可制造性模型，或把该数字明确标为理论寻址容量而非已验证规模。
-
-71. 文中第 16 页第 525–537 行，作者称该平台有望广泛用于研究和临床，但证据仅来自麻醉啮齿动物的硬脑膜外记录，缺少更大动物、清醒长期记录、组织反应、临床连接及安全验证。请收敛临床转化措辞，并明确相对于 4,096 通道 TFT 阵列、5,376 通道集成系统和同复用比专用 ROIC 的优势与性能取舍（参见 [NeuroCam](https://doi.org/10.1016/j.scib.2025.11.030)、[Fan 等](https://www.nature.com/articles/s44385-026-00103-8)、[Huang 等](https://doi.org/10.1109/JSSC.2026.3711437)）。
-
-72. 文中第 17 页第 541–553 行，作者报告以 450 nm SU-8 平坦化层、1.7 μm SU-8 封装层、Ti/Ir 电极、ACF 键合和激光剥离完成器件，但没有量化薄封装及接头在弯曲、浸泡与慢性植入下的屏障性能。请提供层间/边缘截面、绝缘阻抗、导线漏电、ACF 接头防液结构、弯曲前后结果及取出器件的失效检查。
-
-73. 文中第 17 页第 565–574 行，作者报告 60 °C 加速老化期间每小时进行 26 次 EIS、每次测五个电极，其余随机抽样并持续偏置，但未说明每个电极累计测量次数、空间覆盖与体内实际偏置占空比。请逐阵列提供抽样计划、最差电极和全读出线存活率，并对比持续工作、周期工作与仅浸泡条件下的栅极漂移、漏电、噪声及阻抗。
-
-74. 文中第 18 页第 581–603 行，作者列出了 NI PXIe-6289、Intan RHD/Open Ephys、Pico、移位寄存器和电平转换器的配置，但系统仍依赖自制板卡和软件，文末未见数据与代码可获得性说明（另见第 24 页第 855–877 行）。请公开接线图、板卡 BOM/原理图、控制固件、LabVIEW 与 Python 解复用代码、同步信号和代表性原始数据，或给出明确访问条件。
-
-75. 文中第 18 页第 594–603 行，作者报告 Open Ephys 采样时钟经电阻与肖特基二极管送入 Pico 以同步 TFT 选通，但没有量化长期抖动、相位误差、丢帧及不同头端间的同步精度。请用共同测试脉冲测跨头端时间偏差、长时记录丢样率和时钟漂移，并验证异常上/掉电及控制线毛刺不会使输入或栅氧超限。
-
-76. 文中第 19 页第 625–634 行，作者因驱动电极的恢复幅度偏离群体中位数超过 1 dB 而剔除两个电极对方向，但未给出总样本数及剔除前后串扰分布。请公开全部原始对数、剔除理由和敏感性分析，检查规则是否系统性地移除了高串扰或低增益器件。
-
-77. 文中第 19 页第 635–653 行，作者在 DC 偏置分析中减去每条读出线均值，并在噪声分析中对整段信号线性去趋势、以 2 s Hann 窗估算 PSD，但未说明这些处理对绝对偏置、1 Hz 附近噪声和低频漂移的影响。请同时提供未去均值/未去趋势的数据和相同带宽的敏感性分析，并注明各频带硬件/软件高通设置。
-
-78. 文中第 19 页第 654–668 行，作者在急性手术方法中写 ketamine 加 **dexmedetomidine**，但第 20 页第 707–712 行的体内记录段写 ketamine 加 **medetomidine**，两种药名不能未经说明地互换。请核实实际药物、剂量、追加给药和对应动物，并说明麻醉差异对诱发反应与低频谱的可能影响。
-
-79. 文中第 20 页第 683–706 行，作者报告两只小鼠接受大范围双侧颅窗、玻璃窗、Kwik-Sil、牙科水泥和 3D 打印保护结构的慢性植入，但没有区分阵列材料与机械固定方案对接触稳定性的贡献。请给出硅胶厚度/压紧程度、窗与器件剖面、手术并发症、体重及活动轨迹、感染/伤口情况，并在可能时比较不同固定方案。
-
-80. 文中第 20 页第 690–706 行，作者以两只小鼠的长期电生理作为安全性与稳定性依据，但没有报告硬脑膜增厚、压迫、炎症或皮层/脑膜组织学。请增加终点组织切片及对照侧分析，或把结论严格限定为电功能可维持约 90 天，不推断完整组织相容性。
-
-81. 文中第 20 页第 713 行至第 21 页第 715 行，作者报告在小脑螺钉、接地和阵列集成参考三种配置中选噪声最低者，却未说明每项实验及每个日期实际采用哪一种；参考变化可能掩盖慢性噪声变化。请逐实验列明参考配置，并比较三种配置在同一阵列、同一时段的噪声，长期分析尽量使用固定参考或报告配置调整后的结果。
-
-82. 文中第 21 页第 721–727 行，作者报告解复用后用 `filtfilt` 做各频带分析，但未给出滤波器阶数、边界处理和抗混叠步骤，高频诱发波形可能出现滤波前后时间定位差异。请公开完整采样和处理参数，展示关键图的原始信号与滤波后信号，并量化事件潜伏期对滤波设置的敏感性。
-
-83. 文中第 22 页第 780–782 行、第 23 页第 838–850 行，作者提供的参考文献 [12] 缺文章编号或页码，[38] 缺作者和正式题名，[40] 的产品数据表链接断行且难以复核。请补全书目信息、DOI/稳定链接及相关数据表版本，并核查正文与表 1 引文是否指向对应实验结果。
-
-84. 文中第 25 页补充材料第 4–8 行，作者把 256 电极高速子集所在阵列写成“1,204 electrodes”，但正文一直说明其母阵列为 1,024 电极（第 8 页第 288–295 行）。请核对为 1,024，并检查视频编号与正文引用的一致性。
-
-85. 文中第 30 页表 1（表题第 879–880 行），作者把本文“3,072 电极”和“90 天慢性”置于同一列，却未在表内注明后者来自 **1,024 电极、两只小鼠**，容易误读为最大阵列已慢性植入。请增加版型、动物数、有效电极数、急性/慢性测试、植入层次和噪声频带等列，明确每个指标所属实验。
-
-86. 文中第 30 页表 1（表题第 879–880 行），作者把本文的“Scaled fabrication”标为 Yes、文献 [28] 标为 No，但 [28] 原文报告工业规模产线；该二元分类缺少统一定义。请给出晶圆/基板面积、代工流程、产量、跨批良率和全功能判据，并按同一标准重评所有工作，必要时删除该行。
-
-87. 文中第 30 页表 1（表题第 879–880 行），作者并列比较文献 [29] 的 2,500 总电极、100 个体内电极、28 天慢性与本文的 3,072/1,024 两版型数据，但各列的电极数与慢性时间并不总来自同一器件配置；还未涵盖 [Fan 等 2026](https://www.nature.com/articles/s44385-026-00103-8) 等较新系统。请以“同一配置的最大实际验证规模”为核心重作表格，区分电极总数、同一时段读出数、真实有效数、体外与体内噪声、急性/慢性天数，并说明纳入/排除文献的规则。
+32. In Table 1 on page 25 (caption, lines 879–880), you place the 2,500 total electrodes, 100 electrodes validated in vivo, and 28-day chronic duration reported by Xu et al. [29] alongside results from the present 3,072- and 1,024-electrode designs, although these metrics do not always come from the same device configuration. The table also omits newer systems such as that of [Fan et al.](https://www.nature.com/articles/s44385-026-00103-8) [16]. Please reconstruct the table using results validated for the same configuration, distinguish total electrode count, simultaneous readout count, number of functional electrodes, noise bandwidth, and acute and chronic validation periods, and state the criteria for including comparator studies.

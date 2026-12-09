@@ -1,3 +1,4 @@
+from pathlib import Path
 from docx import Document
 from docx.shared import Cm, Pt, RGBColor
 from docx.enum.text import WD_ALIGN_PARAGRAPH, WD_LINE_SPACING
@@ -5,7 +6,7 @@ from docx.enum.table import WD_TABLE_ALIGNMENT, WD_CELL_VERTICAL_ALIGNMENT
 from docx.oxml import OxmlElement
 from docx.oxml.ns import qn
 
-OUT = r"D:\lmy-graduate\workspace\docs\mynotes\课题四2026年度重要进展及成果.docx"
+OUT = Path(__file__).resolve().parent / "课题四2026年度重要进展及成果.docx"
 
 doc = Document()
 sec = doc.sections[0]

@@ -1,3 +1,4 @@
+from pathlib import Path
 from docx import Document
 from docx.shared import Cm, Pt, RGBColor
 from docx.enum.text import WD_ALIGN_PARAGRAPH
@@ -5,8 +6,8 @@ from docx.enum.table import WD_TABLE_ALIGNMENT, WD_CELL_VERTICAL_ALIGNMENT
 from docx.oxml import OxmlElement
 from docx.oxml.ns import qn
 
-SOURCE = r"D:\lmy-graduate\workspace\docs\mynotes\report_review_20261121.docx"
-OUTPUT = r"D:\lmy-graduate\workspace\docs\mynotes\专项2026年度执行情况报告_微丝电极修订.docx"
+SOURCE = Path(__file__).resolve().parent / "report_review_20261121.docx"
+OUTPUT = Path(__file__).resolve().parent / "专项2026年度执行情况报告_微丝电极修订.docx"
 
 doc = Document(SOURCE)
 

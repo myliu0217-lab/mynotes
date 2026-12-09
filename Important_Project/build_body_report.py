@@ -11,8 +11,8 @@ from docx.oxml import OxmlElement
 from docx.oxml.ns import qn
 
 TEMPLATE = Path(r"C:\Users\12508\Downloads\正文模板.docx")
-SOURCE = Path(r"D:\lmy-graduate\workspace\docs\mynotes\annual_source_1120_readonly.docx")
-OUTPUT = Path(r"D:\lmy-graduate\workspace\docs\mynotes\课题四2026年度科技报告正文_按模板.docx")
+SOURCE = Path(__file__).resolve().parent / "annual_source_1120_readonly.docx"
+OUTPUT = Path(__file__).resolve().parent / "课题四2026年度科技报告正文_按模板.docx"
 
 src = Document(SOURCE)
 doc = Document(TEMPLATE)

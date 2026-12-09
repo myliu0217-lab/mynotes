@@ -7,7 +7,7 @@ from docx.text.paragraph import Paragraph
 
 
 source = Path(r"C:\Users\12508\Downloads\正文模板.docx")
-target = Path(r"D:\lmy-graduate\workspace\docs\mynotes\正文模板_引言正文扩充及参考文献.docx")
+target = Path(__file__).resolve().parent / "正文模板_引言正文扩充及参考文献.docx"
 shutil.copy2(source, target)
 doc = Document(target)
 p = list(doc.paragraphs)
