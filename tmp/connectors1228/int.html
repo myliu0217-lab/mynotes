@@ -1,0 +1,861 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+	<link rel="shortcut icon" href="image-src/intan-icon-64.png" />
+
+	<link rel="stylesheet"
+		 href="https://fonts.googleapis.com/css?family=Open+Sans:400,400i,600|Roboto+Slab:400&display=swap" />
+
+	<link rel="stylesheet" type="text/css" href="intan-main.css" />
+
+	<script>
+	function openTab(tabName)
+	{
+		var i, tabcontent, tablinks;
+
+		// Get all elements with class="tabcontent" and hide them
+		tabcontent = document.getElementsByClassName("tabcontent");
+		for (i = 0; i < tabcontent.length; i++) {
+			tabcontent[i].style.display = "none";
+		}
+
+		// Get all elements with class="tablinks" and remove the class "active"
+		tablinks = document.getElementsByClassName("tablinks");
+		for (i = 0; i < tablinks.length; i++) {
+			tablinks[i].className = tablinks[i].className.replace(" active", "");
+		}
+
+		// Show the current tab, and add an "active" class to the button that opened the tab
+		document.getElementById(tabName).style.display = "block";
+		document.getElementById(tabName + "Button").className += " active";
+	}
+
+	function getQueryVariable(variable)
+	{
+		   var query = window.location.search.substring(1);
+		   var vars = query.split("&");
+		   for (var i = 0; i < vars.length; i++) {
+			   var pair = vars[i].split("=");
+			   if (pair[0] == variable) {
+					return pair[1];
+				}
+		   }
+		   return(false);
+	}
+
+	function linkSavingYPos(linkname)
+	{
+			window.open(linkname + '&yPos=' + window.pageYOffset, '_top');
+	}
+
+	var warn = document.getElementsByClassName("javascript-warning");
+	var i;
+
+	for (i = 0; i < warn.length; i++) {
+		warn[i].classList.add("hidden");
+	}
+	</script>
+
+	<!--<script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.3/jquery.min.js"></script>-->
+	<!--<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>-->
+	<!--<script src="jquery.min.js"></script>-->
+
+	<meta charset="UTF-8">
+	<meta name="description" content="Intan Technologies develops specialized integrated circuits for electrophysiology 
+		interfaces and neuroscience instrumentation." />
+	<meta name="keywords" content="electrophysiology, ephys, neuroscience, neurophysiology, amplifier, instrumentation, 
+		neural, recording, stimulator, ASIC, microchip, integrated circuit, open source" />
+	<meta property="og:locale" content="en_US" />
+	<meta property="og:type" content="website" />
+	<meta property="og:title" content="Intan Technologies" />
+	<meta property="og:description" content="Intan Technologies develops specialized integrated circuits for electrophysiology 
+		interfaces and neuroscience instrumentation." />
+	<meta property="og:url" content="https://www.intantech.com" />
+	<meta property="og:site_name" content="Intan Technologies" />
+
+<!-- beginning of title insert -->
+<title>RHD Recording Headstages | Intan Technologies</title>
+<!-- end of title insert -->
+</head>
+
+<body>
+<div id="container">
+
+<div id="header">
+	
+	<div class="dropmenu">
+	
+		<a href="index.html"><img src="image-src/intan_logo_white_transparent_80_plus20_high.png" width="224" height="100" alt="Intan Technologies" /></a>
+
+		<div class="search-box-outer"><div class="search-box">
+			<script async src="https://cse.google.com/cse.js?cx=006806647716943653111:rpasocuxcnx"></script>
+			<div class="gcse-search"></div>
+		</div></div>
+	
+		<div class="dropdown">
+			<button class="dropbtn">Systems</button>
+			<div class="dropdown-content wide">
+				<div class="subdropdown">
+					<button class="subdropbtn">
+						<a href="RHD_system.html">RHD Recording System</a>
+					</button>
+					<div class="subdropdown-content">
+						<a href="RHD_system.html">Overview</a>
+						<a href="recording_controller.html">Controllers</a>
+						<a href="RHD_headstages.html">Headstages</a>
+						<a href="RHD_SPI_cables.html">Cables</a>
+					</div>
+				</div>
+				<div class="subdropdown">
+					<button class="subdropbtn">
+						<a href="RHS_system.html">RHS Stim/Recording System</a>
+					</button>
+					<div class="subdropdown-content">
+						<a href="RHS_system.html">Overview</a>
+						<a href="stim_record_controller.html">Controller</a>
+						<a href="RHS_headstages.html">Headstages</a>
+						<a href="RHS_SPI_cables.html">Cables</a>
+					</div>
+				</div>
+				<div class="dropdown-content wide">
+					<a href="RHX_software.html">RHX Software</a>
+				</div>
+			</div>
+		</div>
+		
+		<div class="dropdown">
+			<button class="dropbtn">Chips</button>
+			<div class="dropdown-content wide">
+				<a href="products_RHD2000.html">RHD Amplifier Chips</a>
+				<a href="products_RHA2000.html">RHA Amplifier Chips</a>
+				<a href="products_RHS2000.html">RHS Stim/Amplifier Chips</a>
+			</div>
+		</div>
+
+		<div class="dropdown">
+			<button class="dropbtn">Downloads</button>
+			<div class="dropdown-content">
+				<a href="downloads.html?tabSelect=Manuals">User Manuals</a>
+				<a href="downloads.html?tabSelect=Datasheets">Chip Datasheets</a>
+				<a href="downloads.html?tabSelect=Software">Software</a>
+				<a href="downloads.html?tabSelect=Source">Source Code</a>
+				<a href="downloads.html?tabSelect=Firmware">MCU Firmware</a>
+				<a href="downloads.html?tabSelect=Design">Design Resources</a>
+			</div>
+		</div>
+
+		<div class="dropdown">
+			<button class="dropbtn">Orders</button>
+			<div class="dropdown-content">
+				<a href="pricing.html">Orders & Pricing</a>
+			</div>
+		</div>
+		
+		<div class="dropdown">
+			<button class="dropbtn">Users</button>
+			<div class="dropdown-content">
+				<a href="organizations.html">Organizations</a>
+				<a href="map.html">User Map</a>
+				<a href="publications.html">Publications</a>
+			</div>
+		</div>
+
+		<div class="dropdown">
+			<button class="dropbtn">About</button>
+			<div class="dropdown-content">
+				<a href="aboutus.html">About Us</a>
+				<a href="contactus.html">Contact</a>
+				<a href="careers.html">Careers</a>
+			</div>
+		</div>
+	</div>
+
+</div><!-- end of header -->
+<!-- end of common header -->
+<div id="content">
+
+<ul class="breadcrumb">
+	<li><a href="index.html">Home</a></li>
+	<li><a href="RHD_system.html">RHD Recording System</a></li>
+	<li>RHD Recording Headstages</li>
+</ul>
+
+<div class="column940"><h2>RHD Recording Headstages</h2>
+	
+	<div class="tabgroup">
+
+		<div class="tab">
+			<button class="tablinks" onclick="linkSavingYPos('RHD_headstages.html?tabSelect=General')" id="GeneralButton">General Info</button>
+			<button class="tablinks" onclick="linkSavingYPos('RHD_headstages.html?tabSelect=RHD16ch')" id="RHD16chButton">16-Channel</button>
+			<button class="tablinks" onclick="linkSavingYPos('RHD_headstages.html?tabSelect=RHD16chBP')" id="RHD16chBPButton">16-Channel with Bipolar Inputs</button>
+			<button class="tablinks" onclick="linkSavingYPos('RHD_headstages.html?tabSelect=RHD32ch')" id="RHD32chButton">32-Channel</button>
+			<button class="tablinks" onclick="linkSavingYPos('RHD_headstages.html?tabSelect=RHD64ch')" id="RHD64chButton">64-Channel</button>
+			<button class="tablinks" onclick="linkSavingYPos('RHD_headstages.html?tabSelect=RHD128ch')" id="RHD128chButton">128-Channel</button>
+		</div>
+
+		<div class="tabcontentgroup">
+
+			<div id="General" class="tabcontent">
+				<h2>General Information</h2>
+				<p>We offer several types of RHD headstages that allow users to connect to electrodes (not included) 
+				and record electrophysiological signals from up to 128 low-noise amplifier channels.</p>
+
+				<p>Each headstage contains an Intan RHD amplifier chip, a few support components, a small connector to 
+				mate with a digital interface cable, and a connector to mate with a variety of commercial recording electrodes.  
+				Multiple headstages may be connected to an RHD recording controller or USB interface board using thin, 
+				flexible SPI interface cables.  All signals are amplified and digitized directly on the headstage, so data
+				on the interface cables is purely digital and immune to noise pickup.</p>
+				
+				<p>Every RHD headstage has the following capabilities when used in an RHD recording system:
+				<ul>
+					<li>Monitor and record signals from all amplifier channels at sampling rates up to 30&nbsp;kSamples/s per channel.</li>
+					<li>Reconfigure amplifier analog bandwidth from software over a range of 0.1&nbsp;Hz to 20&nbsp;kHz.</li>
+					<li>Measure <em>in situ</em> electrode impedances at user-selectable frequencies.</li>
+				</ul></p>
+				
+				<div class="box-alert">
+					<p><strong>Note:</strong> RHD headstages <strong>do not</strong> work with the RHS 
+					stim/recording controller.  The RHD and RHS systems are not compatible.</p>
+				</div>
+
+			</div>
+			
+			<div id="RHD16ch" class="tabcontent">
+				<h2>RHD 16-Channel Recording Headstages</h2>
+				
+				<div class="column-table-440-left">
+					<p>Our 16-channel recording headstages have 18-pin electrode connectors that mate with many 
+					commercially-available electrodes, including probes from the following companies:</p>
+					<ul class="custom-list">
+						<li><a href="http://www.atlasneuro.com/" target="_blank">Atlas Neuroengineering</a> (16ch semi-chronic, chronic probes)</li>
+						<li><a href="http://doriclenses.com/life-sciences/295-opto-electric-cannulas" target="_blank">Doric Lenses</a> (opto-electric cannulas)</li>
+						<li><a href="https://www.microprobes.com" target="_blank">MicroProbes</a> (most array types)</li>
+						<li><a href="https://www.neuronexus.com/" target="_blank">NeuroNexus</a> (CM16LP, OCM16LP, H16, HC16, OH16LP, DM16, MR_CM16, MR_H16, V16, OV16, VC16 and others)</li>
+						<li><a href="https://www.plexon.com/" target="_blank">Plexon</a> (CON/16o25m-18P, CON/16m-V, and others)</li>
+						<li><a href="https://www.cambridgeneurotech.com/" target="_blank">Cambridge NeuroTech</a> (ASSY-79 probes)</li>
+					</ul>
+					
+					<p>These headstages also mate with the following Intan custom electrode adapters:</p>
+					<ul class="custom-list">
+						<li><a href="electrode_adapters.html?tabSelect=Board18pin">18-pin electrode adapter board</a></li>
+						<li><a href="electrode_adapters.html?tabSelect=Wire18pin">18-pin wire adapter</a></li>
+					</ul>
+
+					<p>The 16-channel headstages come in two versions: with and without a 3-axis accelerometer which can
+					be used to synchronize electrophysiological data with headstage movement.</p>
+											
+					<table class="table-pricing">
+					<thead>
+					<tr>
+						<th class="header-spec-name" scope="col"><h6>Technical Specs</h6></th>
+						<th class="header-spec-value" scope="col">Part #C3334<br />RHD 16ch</th>
+						<th class="header-spec-value" scope="col">Part #C3335<br />RHD 16ch + accel</th>
+					</tr>
+					</thead>
+					<tr>
+						<td><strong>headstage inputs</strong></td>
+						<td colspan="2" class="center">16 unipolar inputs, common reference, ground</td>
+					</tr>
+					<tr>
+						<td><strong>electrode connector</strong></td>
+						<td colspan="2" class="center">Omnetics A79041: 18 pins, 2 guide posts</td>
+					</tr>
+					<tr>
+						<td><strong>data cable connector</strong></td>
+						<td colspan="2" class="center">12-pin RHD SPI cable connector;<br />high-speed serial digital data</td>
+					</tr>
+					<tr>
+						<td><strong>3-axis accelerometer</strong></td>
+						<td class="center">no</td>
+						<td class="center">yes</td>
+					</tr>
+					<tr>
+						<td><strong>size</strong></td>
+						<td class="center">23 mm x 13 mm</td>
+						<td class="center">19 mm x 13 mm</td>
+					</tr>
+					<tr>
+						<td><strong>mass</strong></td>
+						<td class="center">0.79 grams</td>
+						<td class="center">0.92 grams</td>
+					</tr>
+
+					</table>
+					
+				</div>
+
+				<div class="column-table-440-right">
+
+					<table class="table-pricing top-image"><thead><tr><th>
+						<img src="image-src/RHD2132_16ch_board_with_cable_431.jpg" width="431" height="295" alt="Intan RHD 16ch headstage with SPI interface cable" class="align-center" />
+					</th></tr></thead></table>
+					<table class="table-pricing"><thead><tr>
+						<th style="width: 100%" scope="col">RHD 16-channel headstage with ultra thin SPI interface cable</th>
+					</tr></thead></table>
+
+					<table class="table-pricing top-image"><thead><tr><th>
+						<img src="image-src/C3334_and_C3335_with_penny_323.jpg" width="323" height="265" alt="Intan RHD 16ch headstage with accelerometer" class="align-center" />
+					</th></tr></thead></table>
+					<table class="table-pricing"><thead><tr>
+						<th style="width: 100%" scope="col">RHD 16-channel headstage with accelerometer (top and bottom 
+						views).  A 3-axis accelerometer is mounted on the bottom of the headstage.</th>
+					</tr></thead></table>
+				
+				</div>
+
+				<button class="accordion" id="Ports16ch">Headstage Details</button>
+				<div class="panel">
+					<p><img src="image-src/RHD2132_16ch_board_labeled_600.jpg" alt="Intan RHD 16ch headstage with ports labeled" width="600" height="275" class="align-center" /></p>
+					<p>The zero-ohm jumper R0 may be removed to disconnect the reference electrode from ground.</p>
+				</div>
+
+				<button class="accordion" id="Pinout16ch">Electrode Connector Pinout</button>
+				<div class="panel">
+					<p><img src="image-src/RHD2132_16ch_electrode_connector_600.jpg" alt="Intan RHD 16ch headstage electrode connector pinout" width="600" height="325" class="align-center" /></p>
+					<p>These headstages use a 32-channel RHD amplifier chip.  Amplifier channels 0-7 and 24-31 are tied to ground.</p>
+				</div>
+
+			</div>
+
+			<div id="RHD16chBP" class="tabcontent">
+				<h2>RHD 16-Channel Bipolar-Input Recording Headstages</h2>
+				
+				<div class="column-table-440-left">
+					<p>This headstage is optimized for recording 
+					applications where pairs of electrodes having similar impedances are used, such as surface EMG.  
+					The 16-channel bipolar-input recording headstages have independent in+ and in- inputs on each 
+					amplifier channel for paired differential recording.</p>
+
+					
+					<p>These headstages mate with the following Intan custom electrode adapters:</p>
+					<ul class="custom-list">
+						<li><a href="electrode_adapters.html?tabSelect=Board36pin">36-pin electrode adapter board</a></li>
+						<li><a href="electrode_adapters.html?tabSelect=Wire36pin">36-pin wire adapter</a></li>
+					</ul>
+
+					<p>The 16-channel bipolar-input headstages come in two versions: with and without a 3-axis accelerometer which can
+					be used to synchronize electrophysiological data with headstage movement.</p>
+											
+					<table class="table-pricing">
+					<thead>
+					<tr>
+						<th class="header-spec-name" scope="col"><h6>Technical Specs</h6></th>
+						<th class="header-spec-value" scope="col">Part #C3313<br />RHD 16ch bipolar<br />&nbsp;</th>
+						<th class="header-spec-value" scope="col">Part #C3323<br />RHD 16ch bipolar<br />+ accel</th>
+					</tr>
+					</thead>
+					<tr>
+						<td><strong>headstage inputs</strong></td>
+						<td colspan="2" class="center">16 bipolar inputs (in+, in-), ground</td>
+					</tr>
+					<tr>
+						<td><strong>electrode connector</strong></td>
+						<td colspan="2" class="center">Omnetics A79025: 36 pins, 4 guide posts</td>
+					</tr>
+					<tr>
+						<td><strong>data cable connector</strong></td>
+						<td colspan="2" class="center">12-pin RHD SPI cable connector;<br />high-speed serial digital data</td>
+					</tr>
+					<tr>
+						<td><strong>3-axis accelerometer</strong></td>
+						<td class="center">no</td>
+						<td class="center">yes</td>
+					</tr>
+					<tr>
+						<td><strong>size</strong></td>
+						<td class="center">24 mm x 15 mm</td>
+						<td class="center">24 mm x 15.5 mm</td>
+					</tr>
+					<tr>
+						<td><strong>mass</strong></td>
+						<td class="center">0.94 grams</td>
+						<td class="center">1.03 grams</td>
+					</tr>
+
+					</table>
+					
+				</div>
+
+				<div class="column-table-440-right">
+
+					<table class="table-pricing top-image"><thead><tr><th>
+						<img src="image-src/RHD2216_board_431.jpg" width="431" height="273" alt="Intan RHD 16ch bipolar-input headstage" class="align-center" />
+					</th></tr></thead></table>
+					<table class="table-pricing"><thead><tr>
+						<th style="width: 100%" scope="col">RHD 16-channel bipolar-input headstage with SPI interface cable</th>
+					</tr></thead></table>
+
+					<table class="table-pricing top-image"><thead><tr><th>
+						<img src="image-src/RHD2216_amp_accel_board_431.jpg" width="431" height="289" alt="Intan RHD 16ch bipolar-input headstage with accelerometer" class="align-center" />
+					</th></tr></thead></table>
+					<table class="table-pricing"><thead><tr>
+						<th style="width: 100%" scope="col">RHD 16-channel bipolar-input headstage with accelerometer</th>
+					</tr></thead></table>
+				
+				</div>
+
+				<button class="accordion" id="Ports16chBipolar">Headstage Details</button>
+				<div class="panel">
+					<p><img src="image-src/RHD2216_amp_board_labeled_600.jpg" alt="Intan RHD 16ch bipolar-input headstage with ports labeled" width="600" height="284" class="align-center" /></p>
+					<p><strong>Note:</strong> Headstage version with accelerometer does not include 0.1" mounting hole.</p>
+				</div>
+
+				<button class="accordion" id="Pinout16chBipolar">Electrode Connector Pinout</button>
+				<div class="panel">
+					<p><img src="image-src/RHD2216_amp_board_electrode_connector_600.jpg" alt="Intan RHD 16ch bipolar-input headstage electrode connector pinout" width="600" height="303" class="align-center" /></p>
+					<p>Four redundant GND pins are provided on the electrode connector; only one needs to be connected.</p>
+				</div>
+
+			</div>
+
+			<div id="RHD32ch" class="tabcontent">
+				<h2>RHD 32-Channel Recording Headstages</h2>
+				
+				<div class="column-table-440-left">
+					<p>Our 32-channel recording headstages have 36-pin electrode connectors that mate with many 
+					commercially-available electrodes, including probes from the following companies:</p>
+					<ul class="custom-list">
+						<li><a href="http://www.atlasneuro.com/" target="_blank">Atlas Neuroengineering</a> (32ch semi-chronic, chronic probes)</li>
+						<li><a href="https://www.blackrockmicro.com/" target="_blank">Blackrock Microsystems</a> (Cereplex M connector)</li>
+						<li><a href="https://www.bmseed.com/" target="_blank">BMSEED</a> (in vitro MEAs)</li>
+						<li><a href="http://doriclenses.com/life-sciences/295-opto-electric-cannulas" target="_blank">Doric Lenses</a> (opto-electric cannulas)</li>
+						<li><a href="https://www.microprobes.com" target="_blank">MicroProbes</a> (most array types)</li>
+						<li><a href="https://www.neuronexus.com/" target="_blank">NeuroNexus</a> (CM32, OCM32LP, H32, OH32LP, MR_CM32, MR_H32, V32, OV32, VC32, MR_H64, MR_HC64, MCM64, MH64, MSH64 and others)</li>
+						<li><a href="https://www.plexon.com/" target="_blank">Plexon</a> (CON/32m-V and others)</li>
+						<li><a href="https://www.cambridgeneurotech.com/" target="_blank">Cambridge NeuroTech</a> (ASSY-116 probes)</li>
+					</ul>
+					
+					<p>These headstages also mate with the following Intan custom electrode adapters:</p>
+					<ul class="custom-list">
+						<li><a href="electrode_adapters.html?tabSelect=Board36pin">36-pin electrode adapter board</a></li>
+						<li><a href="electrode_adapters.html?tabSelect=Wire36pin">36-pin wire adapter</a></li>
+					</ul>
+
+					<p>The 32-channel headstages come in two versions: with and without a 3-axis accelerometer which can
+					be used to synchronize electrophysiological data with headstage movement.</p>
+											
+					<table class="table-pricing">
+					<thead>
+					<tr>
+						<th class="header-spec-name" scope="col"><h6>Technical Specs</h6></th>
+						<th class="header-spec-value" scope="col">Part #C3314<br />RHD 32ch</th>
+						<th class="header-spec-value" scope="col">Part #C3324<br />RHD 32ch + accel</th>
+					</tr>
+					</thead>
+					<tr>
+						<td><strong>headstage inputs</strong></td>
+						<td colspan="2" class="center">32 unipolar inputs, common reference, ground</td>
+					</tr>
+					<tr>
+						<td><strong>electrode connector</strong></td>
+						<td colspan="2" class="center">Omnetics A79025: 36 pins, 4 guide posts</td>
+					</tr>
+					<tr>
+						<td><strong>data cable connector</strong></td>
+						<td colspan="2" class="center">12-pin RHD SPI cable connector;<br />high-speed serial digital data</td>
+					</tr>
+					<tr>
+						<td><strong>3-axis accelerometer</strong></td>
+						<td class="center">no</td>
+						<td class="center">yes</td>
+					</tr>
+					<tr>
+						<td><strong>size</strong></td>
+						<td class="center">24 mm x 15 mm</td>
+						<td class="center">24 mm x 15.5 mm</td>
+					</tr>
+					<tr>
+						<td><strong>mass</strong></td>
+						<td class="center">0.94 grams</td>
+						<td class="center">1.03 grams</td>
+					</tr>
+
+					</table>
+					
+				</div>
+
+				<div class="column-table-440-right">
+
+					<table class="table-pricing top-image"><thead><tr><th>
+						<img src="image-src/RHD2132_board_with_cable_431.jpg" width="431" height="278" alt="Intan RHD 32ch headstage with SPI interface cable" class="align-center" />
+					</th></tr></thead></table>
+					<table class="table-pricing"><thead><tr>
+						<th style="width: 100%" scope="col">RHD 32-channel headstage with SPI interface cable</th>
+					</tr></thead></table>
+
+					<table class="table-pricing top-image"><thead><tr><th>
+						<img src="image-src/RHD2132_amp_accel_board_angle_431.jpg" width="431" height="262" alt="Intan RHD 32ch headstage with accelerometer" class="align-center" />
+					</th></tr></thead></table>
+					<table class="table-pricing"><thead><tr>
+						<th style="width: 100%" scope="col">RHD 32-channel headstage with accelerometer</th>
+					</tr></thead></table>
+				
+				</div>
+
+				<button class="accordion" id="Ports32ch">Headstage Details</button>
+				<div class="panel">
+					<p><img src="image-src/RHD2132_amp_board_labeled_600.jpg" alt="Intan RHD 32ch headstage with ports labeled" width="600" height="314" class="align-center" /></p>
+					<p>The zero-ohm jumper R0 may be removed to disconnect the reference electrode from ground.</p>  
+					<p><strong>Note:</strong> Headstage version with accelerometer does not include 0.1" mounting hole.</p>
+				</div>
+
+				<button class="accordion" id="Pinout32ch">Electrode Connector Pinout</button>
+				<div class="panel">
+					<p><img src="image-src/RHD2132_amp_board_electrode_connector_600.jpg" alt="Intan RHD 32ch headstage electrode connector pinout" width="600" height="284" class="align-center" /></p>
+					<p>Two redundant REF pins and two redundant GND pins are provided on the electrode connector; only one needs to be
+					connected.</p>
+				</div>
+
+			</div>
+			
+			<div id="RHD64ch" class="tabcontent">
+				<h2>RHD 64-Channel Recording Headstages</h2>
+				
+				<div class="column-table-440-left">
+					<p>Our 64-channel recording headstages have two 36-pin electrode connectors that mate with many 
+					commercially-available electrodes, including probes from the following companies:</p>
+					<ul class="custom-list">
+						<li><a href="http://www.atlasneuro.com/" target="_blank">Atlas Neuroengineering</a> (64ch semi-chronic, chronic probes)</li>
+						<li><a href="https://www.microprobes.com" target="_blank">MicroProbes</a> (MBA brush array and others)</li>
+						<li><a href="https://www.neuronexus.com/" target="_blank">NeuroNexus</a> (H64LP, V64, MCM64, MH64, MSH64, MA128, MH128, MHS128)</li>
+						<li><a href="https://www.cambridgeneurotech.com/" target="_blank">Cambridge NeuroTech</a> (ASSY-156 probes)</li>
+					</ul>
+					
+					<p>These headstages also mate with the following Intan custom electrode adapters (two adapters are required):</p>
+					<ul class="custom-list">
+						<li><a href="electrode_adapters.html?tabSelect=Board36pin">36-pin electrode adapter board</a></li>
+						<li><a href="electrode_adapters.html?tabSelect=Wire36pin">36-pin wire adapter</a></li>
+					</ul>
+
+					<p>The 64-channel headstages come in two versions: with and without a 3-axis accelerometer which can
+					be used to synchronize electrophysiological data with headstage movement.</p>
+											
+					<table class="table-pricing">
+					<thead>
+					<tr>
+						<th class="header-spec-name" scope="col"><h6>Technical Specs</h6></th>
+						<th class="header-spec-value" scope="col">Part #C3315<br />RHD 64ch</th>
+						<th class="header-spec-value" scope="col">Part #C3325<br />RHD 64ch + accel</th>
+					</tr>
+					</thead>
+					<tr>
+						<td><strong>headstage inputs</strong></td>
+						<td colspan="2" class="center">64 unipolar inputs, common reference, ground</td>
+					</tr>
+					<tr>
+						<td><strong>electrode connector</strong></td>
+						<td colspan="2" class="center">2x Omnetics A79025: 36 pins, 4 guide posts each</td>
+					</tr>
+					<tr>
+						<td><strong>data cable connector</strong></td>
+						<td colspan="2" class="center">12-pin RHD SPI cable connector;<br />high-speed serial digital data</td>
+					</tr>
+					<tr>
+						<td><strong>3-axis accelerometer</strong></td>
+						<td class="center">no</td>
+						<td class="center">yes</td>
+					</tr>
+					<tr>
+						<td><strong>size</strong></td>
+						<td class="center">21 mm x 14 mm</td>
+						<td class="center">22 mm x 14 mm</td>
+					</tr>
+					<tr>
+						<td><strong>mass</strong></td>
+						<td class="center">1.30 grams</td>
+						<td class="center">1.38 grams</td>
+					</tr>
+
+					</table>
+					
+				</div>
+
+				<div class="column-table-440-right">
+
+					<table class="table-pricing top-image"><thead><tr><th>
+						<img src="image-src/RHD2164_BGA_headstage_chip_and_penny_431.jpg" width="431" height="344" alt="Intan RHD 64ch headstage" class="align-center" />
+					</th></tr></thead></table>
+					<table class="table-pricing"><thead><tr>
+						<th style="width: 100%" scope="col">RHD 64-channel headstage</th>
+					</tr></thead></table>
+
+					<table class="table-pricing top-image"><thead><tr><th>
+						<img src="image-src/RHD2164_BGA_amp_accel_board_penny_431.jpg" width="431" height="330" alt="Intan RHD 64ch headstage with accelerometer" class="align-center" />
+					</th></tr></thead></table>
+					<table class="table-pricing"><thead><tr>
+						<th style="width: 100%" scope="col">RHD 64-channel headstage with accelerometer</th>
+					</tr></thead></table>
+				
+				</div>
+
+				<button class="accordion" id="Ports64ch">Headstage Details</button>
+				<div class="panel">
+					<p><img src="image-src/RHD2164_BGA_headstage_labeled_600.jpg" alt="Intan RHD 64ch headstage with ports labeled" width="600" height="297" class="align-center" /></p>
+					<p>The zero-ohm jumper R0 may be removed to disconnect the reference electrode from ground.</p>
+					<p><strong>Note:</strong> Headstage version with accelerometer does not include 0.1" mounting hole.</p>
+				</div>
+
+				<button class="accordion" id="Pinout64ch">Electrode Connector Pinout</button>
+				<div class="panel">
+					<p><img src="image-src/RHD2164_BGA_headstage_electrode_connector_top_600.jpg" alt="Intan RHD 64ch headstage electrode connector pinout (top)" width="600" height="529" class="align-center" /></p>
+					<p><img src="image-src/RHD2164_BGA_headstage_electrode_connector_bottom_600.jpg" alt="Intan RHD 64ch headstage electrode connector pinout (bottom)" width="600" height="532" class="align-center" /></p>
+					<p>Two redundant REF pins and two redundant GND pins are provided on each electrode connector; only one needs to be
+					connected for the entire headstage.</p>
+				</div>
+
+				<button class="accordion" id="Spacing64ch">Electrode Connector Spacing</button>
+				<div class="panel">
+					<p><img src="image-src/64ch_electrode_spacing_600.png" alt="Intan RHD 64ch headstage electrode connector spacing" width="600" height="263" class="align-center" /></p>
+					<p>Units are in inches.</p>
+				</div>
+
+			</div>
+
+			<div id="RHD128ch" class="tabcontent">
+				<h2>RHD 128-Channel Recording Headstage</h2>
+				
+				<div class="column-table-440-left">
+					<p>Our 128-channel recording headstage has two 64-pin Molex SlimStack electrode connectors that 
+					mate with the following silicon probes:</p>
+
+					<ul class="custom-list">
+						<li><a href="http://www.atlasneuro.com/" target="_blank">Atlas Neuroengineering</a> (contact Atlas for specific probes)</li>
+						<li><a href="https://www.neuronexus.com/" target="_blank">NeuroNexus</a> (I128, IH128, I256, or IH256 connector)</li>
+					</ul>
+
+					<p>The following 
+					<a href="files/Intan_RHD2000_128_channel_headstage.pdf" target="_blank">datasheet</a> provides more details 
+					on the operation of the 128-channel headstage.</p>
+											
+					<table class="table-pricing">
+					<thead>
+					<tr>
+						<th class="header-spec-name" scope="col"><h6>Technical Specs</h6></th>
+						<th class="header-spec-value-double" scope="col">Part #C3316<br />RHD 128ch</th>
+					</tr>
+					</thead>
+					<tr>
+						<td><strong>headstage inputs</strong></td>
+						<td class="center">128 unipolar inputs, common reference, ground</td>
+					</tr>
+					<tr>
+						<td><strong>electrode connector</strong></td>
+						<td class="center">2x Molex SlimStack 502426-6410</td>
+					</tr>
+					<tr>
+						<td><strong>data cable connector</strong></td>
+						<td class="center">12-pin RHD SPI cable connector;<br />high-speed serial digital data</td>
+					</tr>
+					<tr>
+						<td><strong>size</strong></td>
+						<td class="center">35 mm x 21 mm</td>
+					</tr>
+					<tr>
+						<td><strong>mass</strong></td>
+						<td class="center">2.05 grams</td>
+					</tr>
+
+					</table>
+					
+				</div>
+
+				<div class="column-table-440-right">
+
+					<table class="table-pricing top-image"><thead><tr><th>
+						<img src="image-src/headstage_128_BGA_angle_431.jpg" width="431" height="333" alt="Intan RHD 128ch headstage" class="align-center" />
+					</th></tr></thead></table>
+					<table class="table-pricing"><thead><tr>
+						<th style="width: 100%" scope="col">RHD 128-channel headstage</th>
+					</tr></thead></table>
+				
+				</div>
+
+				<button class="accordion" id="Ports128ch">Headstage Details</button>
+				<div class="panel">
+					<p><img src="image-src/headstage_128_BGA_top_labeled_600.jpg" alt="Intan RHD 128ch headstage with ports labeled" width="600" height="357" class="align-center" /></p>
+					<p>The zero-ohm jumper R0 on the bottom side of the headstage may be removed to disconnect the reference electrode from ground.
+					Two mounting holes are provided.  Center-to-center spacing of the two Molex connectors is 
+					8.8646&nbsp;mm (0.349&nbsp;inches).</p>
+				</div>
+
+			</div>
+			
+		</div>
+		
+	</div>
+
+</div>
+
+<div class="column460 downloads">
+<div class="box box-blue">
+
+	<h3>Related Products</h3>
+	<ul>
+		<li><a href="RHD_system.html">RHD recording system</a></li>
+		<li><a href="RHD_SPI_cables.html?tabSelect=RHDSPIcables">RHD SPI interface cables</a></li>
+		<li><a href="RHD_SPI_cables.html?tabSelect=RHDdual">RHD dual headstage adapter</a></li>
+		<li><a href="electrode_adapters.html">Adapters</a> for custom electrodes</li>
+		<li><a href="LVDS_adapter_board.html">LVDS adapter board</a> for custom hardware development</li>
+	</ul>
+	<strong><a href="pricing.html?tabSelect=RHD">Pricing information</a></strong>
+	
+</div>
+</div>
+
+<div class="column460 downloads">
+<div class="box box-blue">
+
+	<h3>Supporting Documents</h3>
+	<ul>
+		<li><strong>Application note:</strong> <a href="files/Intan_RHD2000_accelerometer_calibration.pdf" target="_blank">
+		Accelerometer calibration</a></li>
+
+		<li><strong>Application note:</strong> <a href="files/Intan_RHD2000_adding_LED.pdf" target="_blank">
+		Adding an LED to headstages</a></li>
+
+		<li><strong>Application note:</strong> <a href="files/Intan_microphone_app_note.pdf" target="_blank">
+		Interfacing a microphone to headstages</a></li>
+					
+		<li><strong>Application note:</strong> <a href="files/Intan_RHD2000_commutator.pdf" target="_blank">
+		Adapting RHD SPI cables to a commutator</a><br />
+					
+		<li><a href="files/Intan_RHD2000_SPI_cable.pdf" target="_blank">
+		RHD SPI cable/connector specification</a></li>
+		
+		<li>Complete schematics of all RHD headstages are available for 
+		<a href="downloads.html?tabSelect=Design">download</a>.</li>
+	</ul>
+	
+</div>
+</div>
+
+<script>
+// Open the default element.
+openTab("General");
+</script>
+
+</div><!-- end of content -->
+
+
+<!-- beginning of common footer -->
+<script>
+/* Show/hide accordians */
+var p = document.getElementsByClassName("panel");
+var i;
+for (i = 0; i < p.length; i++)
+{
+	p[i].style.display = "none";
+}
+
+var a = document.getElementsByClassName("accordion");
+
+for (i = 0; i < a.length; i++) {
+	a[i].addEventListener("click", function() {
+		/* Toggle between adding and removing the "active" class,
+		to highlight the button that controls the panel */
+		this.classList.toggle("active");
+
+		/* Toggle between hiding and showing the active panel */
+		var pan = this.nextElementSibling;
+		if (pan.style.display === "block") {
+		  pan.style.display = "none";
+		} else {
+		  pan.style.display = "block";
+		}
+	} );
+}
+
+/* Allow query variable to open accordian panel */
+var accSelect = getQueryVariable("accSelect");
+if (accSelect) {
+	var acc = document.getElementsByClassName("accordion");
+	var i;
+
+	for (i = 0; i < acc.length; i++) {
+		if (acc[i].id === accSelect) {
+			acc[i].classList.add("active");
+			var panel = acc[i].nextElementSibling;
+			panel.style.display = "block";
+		}
+	}
+}
+
+/* Allow query variable to open tab */
+var tabSelect = getQueryVariable("tabSelect");
+if (tabSelect) {
+	openTab(tabSelect);
+}
+
+/* Preserve window y position when changing tabs */
+var yPos = getQueryVariable("yPos");
+if (yPos) {
+	window.scrollTo(0,yPos);
+}
+</script>
+
+<div class="column940-10high"></div>	
+<div id="footer">
+	<div class="column260">
+		<a href="index.html"><img src="image-src/intan_logo_white_transparent_70high.png" width="196" height="70" alt="Intan Technologies" /></a>
+		<p>Electrophysiology, miniaturized.&#8482;</p>
+	</div>
+	<div class="column200">
+		<h3>Systems</h3>
+		<a href="RHD_system.html">Record (RHD)</a>
+		<a href="RHS_system.html">Stim/Record (RHS)</a>
+		<a href="RHX_software.html">RHX Software</a>
+		<h3>Chips</h3>
+		<a href="products_RHD2000.html">RHD Amplifier Chips</a>
+		<a href="products_RHS2000.html">RHS Stim/Amplifier Chips</a>
+	</div>
+	<div class="column160">
+		<h3>Downloads</h3>
+		<a href="downloads.html?tabSelect=Manuals">User Manuals</a>
+		<a href="downloads.html?tabSelect=Datasheets">Chip Datasheets</a>
+		<a href="downloads.html?tabSelect=Software">Software</a>
+		<a href="downloads.html?tabSelect=Source">Source Code</a>
+		<a href="downloads.html?tabSelect=Firmware">MCU Firmware</a>
+		<a href="downloads.html?tabSelect=Design">Design Resources</a>
+	</div>
+	<div class="column120">
+		<h3>Orders</h3>
+		<a href="pricing.html">Orders & Pricing</a>
+		<h3>Users</h3>
+		<a href="organizations.html">Organizations</a>
+		<a href="map.html">User Map</a>
+		<a href="publications.html">Publications</a>
+	</div>		
+	<div class="column120">
+		<h3>About</h3>
+		<a href="aboutus.html">About Us</a>
+		<a href="contactus.html">Contact</a>
+		<a href="careers.html">Careers</a>
+	</div>
+	<div class="column940-5high"></div>
+	<div class="column460">
+	<p class="align-right small-text" style="margin-top: 6px">Subscribe to our newsletter to hear about our latest developments.<br />We'll never spam or give this address away.</p>
+	</div>
+	<div class="column460">
+		<!-- Begin Mailchimp Signup Form -->
+		<div id="mc_embed_signup">
+			<form action="https://intantech.us6.list-manage.com/subscribe/post?u=b2bfb490d5b4928241aac22c1&amp;id=ddc5e3bd08" method="post" id="mc-embedded-subscribe-form" name="mc-embedded-subscribe-form" class="validate" target="_blank" novalidate>
+				<div id="mc_embed_signup_scroll">				
+					<input type="email" value="" name="EMAIL" class="email" id="mce-EMAIL" placeholder="email address" required>
+					<!-- real people should not fill this in and expect good things - do not remove this or risk form bot signups-->
+					<div style="position: absolute; left: -5000px;" aria-hidden="true"><input type="text" name="b_b2bfb490d5b4928241aac22c1_ddc5e3bd08" tabindex="-1" value=""></div>
+					<div class="clear"><input type="submit" value="Subscribe" name="subscribe" id="mc-embedded-subscribe" class="button"></div>
+				</div>
+			</form>
+		</div>
+		<!--End mc_embed_signup-->
+	</div>
+
+	<div class="copyright">&copy; 2010-2026 Intan Technologies&ensp;|&ensp;All Rights Reserved</div>
+	
+</div><!-- end of footer -->
+
+</div><!-- end of container -->
+
+</body>
+</html>
+
